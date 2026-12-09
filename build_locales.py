@@ -24,6 +24,10 @@ def nav(lang,sub):
 def links(lang,sub):
     d=catalog[lang];prefix="../" if sub else ""
     return f'<div class="files"><a href="https://claudioterzi82.github.io/dimensione-infinito/universita/index.html">{e(d["univ"])}</a><a href="{cultural(lang)}">{e(d["news"])}</a><a href="{prefix}index.html">{e(d["original"])}</a></div>'
+def academy_teaser(lang,sub):
+    d=json.loads((p/"academy-locales.json").read_text(encoding="utf-8"))[lang]
+    path=("../" if sub else "")+"academy/"+lang+"/index.html"
+    return f'<section id="academy"><div class="eyebrow">OPEN ACADEMY / HUMANITAS</div><h2>{e(d["title"])}</h2><p>{e(d["subtitle"])}. {e(d["desc"])}</p><div class="files"><a href="{path}">{e(d["title"])} →</a></div></section>'
 def potentia_teaser(lang, sub):
     d=json.loads((p/"potentia-locales.json").read_text(encoding="utf-8"))[lang]
     path=("../" if sub else "")+"potentia/"+lang+"/index.html"
@@ -49,7 +53,7 @@ assert original.count("</nav>")==1 and original.count('<section id="prova">')==1
 insertion='<!-- TAC-L10N START -->'+nav("it",False)+'<!-- TAC-L10N END -->'
 sections='<!-- TAC-L10N START -->'+case("it")+culture("it",False)+'<!-- TAC-L10N END -->'
 italian=original.replace("</head>","<!-- TAC-L10N START -->"+alternate()+"<!-- TAC-L10N END --></head>",1).replace("</nav>",'<!-- TAC-L10N START --><a href="#traccia">TRACCIA</a><a href="#cultura">CULTURA</a><!-- TAC-L10N END --></nav>'+insertion,1).replace('<section id="prova">',sections+'<section id="prova">',1)
-italian=italian.replace("<main>","<main><!-- TAC-L10N START -->"+potentia_teaser("it",False)+"<!-- TAC-L10N END -->",1)
+italian=italian.replace("<main>","<main><!-- TAC-L10N START -->"+potentia_teaser("it",False)+academy_teaser("it",False)+"<!-- TAC-L10N END -->",1)
 write("index.html",italian)
 css=re.search(r'<style>(.*?)</style>',original,re.S).group(1)
 css+="\n.language-nav{padding:10px 6vw;background:#f6f5f0}.language-nav [aria-current=page]{background:#006b64;color:white}.translated-figure{max-width:760px;margin:auto}.translated-figure img{width:100%;height:auto}.files a{overflow-wrap:anywhere} .language-nav a{font-weight:650} nav{position:static} .mathline{font-family:Georgia,serif}"
@@ -80,7 +84,7 @@ def figure(i,lang):
     return f'<figure class="translated-figure"><img src="{graphic(imgs[i],lang)}" alt="{e(catalog[lang]["chapters"][i][0])}"><figcaption>{e(catalog[lang]["chapters"][i][0])}</figcaption></figure>'
 for lang in langs:
     if lang=="it":continue
-    d=catalog[lang];body=potentia_teaser(lang,True)
+    d=catalog[lang];body=potentia_teaser(lang,True)+academy_teaser(lang,True)
     for i,(title,para) in enumerate(d["chapters"]):
         body+=f'<section id="s{i+1}"><div class="eyebrow">{i+1:02d} / {e(d["nav"][i])}</div><h2>{e(title)}</h2><p>{e(para)}</p>{figure(i,lang)}'
         if i==4:

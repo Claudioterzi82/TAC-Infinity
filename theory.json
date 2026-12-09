@@ -220,5 +220,24 @@
       "ru"
     ],
     "original_hypothesis_preserved": true
+  },
+  "open_academy": {
+    "id": "TAC-ACADEMY-001",
+    "status": "open_educational_course",
+    "accreditation": false,
+    "suggested_hours": 12,
+    "modules": 8,
+    "languages": [
+      "it",
+      "en",
+      "fr",
+      "es",
+      "ru"
+    ],
+    "catalog": "academy-locales.json",
+    "entry": "academy/it/index.html",
+    "assessment": "self-check questions with explanations and personal assignments; no official grading",
+    "privacy": "completion flags stored locally if supported; no answer submission",
+    "original_materials_preserved": true
   }
 }

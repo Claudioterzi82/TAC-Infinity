@@ -17,3 +17,5 @@ Terzo Sguardo: cinque URL pubblici; Università dell'Essere: edizione originale 
 © 2026 Claudio Terzi.
 
 POTENTIA: catalogo separato potentia-locales.json. Eseguire python build_potentia.py e python build_potentia.py --check, poi build_locales.py per aggiornare il collegamento sulle cinque pagine principali. Il capitolo aggiuntivo non sostituisce le edizioni precedenti.
+
+Academy: academy-locales.json contiene gli otto moduli per ciascuna lingua. Dopo una revisione eseguire python build_academy.py e python build_academy.py --check, poi build_locales.py. La correzione delle opere precedenti va documentata in una versione datata, non sovrascritta tacitamente.

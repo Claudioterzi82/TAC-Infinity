@@ -51,3 +51,7 @@ Le quattro edizioni estere sono adattamenti di lettura, non traduzioni letterali
 La TAC si estende al valore differito degli artefatti conoscitivi. L’analogia atmosferica rimane nella prima edizione; il nuovo oggetto di studio è l’insieme degli esiti raggiungibili quando cambiano capacità, problemi e vincoli. [Edizione illustrata in cinque lingue](https://claudioterzi82.github.io/TAC-Infinity/potentia/it/) · [Documento](POTENTIA.md) · [Specifica](potentia.json) · [Protocollo TAC-002](POTENTIA-PROTOCOL.md) · [Risultati](results/potentia-summary.json). Cinque reperti pubblici R³∞ con provenienza, limiti e link fissati al commit. Nessun archivio privato pubblicato.
 
 Rigenerazione: python build_potentia.py; python build_potentia.py --check; python build_locales.py; python build_locales.py --check.
+
+## Accademia delle Possibilità — corso aperto
+
+Otto moduli, cinque lingue, verifiche con spiegazioni e attività individuali, letture originali e laboratori. Durata orientativa 12 ore; nessuna accreditazione. [IT](academy/it/index.html) · [EN](academy/en/index.html) · [FR](academy/fr/index.html) · [ES](academy/es/index.html) · [RU](academy/ru/index.html). Catalogo: academy-locales.json. Generatore: python build_academy.py; verifica: python build_academy.py --check. I progressi sono locali, senza invio di risposte. Il percorso didattico applica il principio di correzione basato sulle fonti e la distinzione tra risultati verificati, ipotesi e affermazioni non dimostrate.
