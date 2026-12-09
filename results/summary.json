@@ -1,0 +1,131 @@
+{
+  "seeds": 40,
+  "summary": {
+    "dependent": {
+      "private": {
+        "discoveries": 15.4,
+        "heldout": 0.0041,
+        "attempts": 240,
+        "budget": 240,
+        "trajectory": [
+          4.4,
+          6.85,
+          9.025,
+          11.075,
+          13.225,
+          15.4
+        ]
+      },
+      "batched": {
+        "discoveries": 26.2,
+        "heldout": 0.1797,
+        "attempts": 240,
+        "budget": 240,
+        "trajectory": [
+          4.4,
+          8.5,
+          13.075,
+          17.15,
+          21.7,
+          26.2
+        ]
+      },
+      "live": {
+        "discoveries": 31.65,
+        "heldout": 0.3203,
+        "attempts": 240,
+        "budget": 240,
+        "trajectory": [
+          5.875,
+          11.5,
+          17.35,
+          22.65,
+          27.125,
+          31.65
+        ]
+      },
+      "live_cost": {
+        "discoveries": 27.2,
+        "heldout": 0.2141,
+        "attempts": 192,
+        "budget": 240,
+        "trajectory": [
+          4.675,
+          9.575,
+          14.45,
+          18.975,
+          23.15,
+          27.2
+        ]
+      },
+      "paired_live_minus_private": {
+        "mean": 16.25,
+        "min": 0,
+        "max": 29
+      }
+    },
+    "independent": {
+      "private": {
+        "discoveries": 47.8,
+        "heldout": 0.2612,
+        "attempts": 240,
+        "budget": 240,
+        "trajectory": [
+          27.475,
+          39.325,
+          44.7,
+          46.475,
+          47.35,
+          47.8
+        ]
+      },
+      "batched": {
+        "discoveries": 47.8,
+        "heldout": 0.9875,
+        "attempts": 240,
+        "budget": 240,
+        "trajectory": [
+          27.475,
+          39.325,
+          44.7,
+          46.475,
+          47.35,
+          47.8
+        ]
+      },
+      "live": {
+        "discoveries": 47.8,
+        "heldout": 0.9875,
+        "attempts": 240,
+        "budget": 240,
+        "trajectory": [
+          27.475,
+          39.325,
+          44.7,
+          46.475,
+          47.35,
+          47.8
+        ]
+      },
+      "live_cost": {
+        "discoveries": 47.1,
+        "heldout": 0.9437,
+        "attempts": 192,
+        "budget": 240,
+        "trajectory": [
+          23.55,
+          35.575,
+          41.6,
+          44.7,
+          46.2,
+          47.1
+        ]
+      },
+      "paired_live_minus_private": {
+        "mean": 0,
+        "min": 0,
+        "max": 0
+      }
+    }
+  }
+}

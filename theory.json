@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0",
+  "identifier": "R3-ATMOSFERA-001",
+  "title": "T.A.C. ∞ — Teoria dell'Atmosfera Cognitiva",
+  "founder": "Claudio Terzi",
+  "date": "2026-12-09",
+  "status": "research_proposal_not_validated",
+  "language": [
+    "it",
+    "en"
+  ],
+  "attribution": "Original intuition: Claudio Terzi; formulation and prototype drafted with AI assistance.",
+  "hypothesis": "Mutually modifying agents and persistent informational environments can exhibit measurable cognitive capabilities beyond matched-resource isolated or static environments, in some task classes.",
+  "scope": "Authorized synthetic or consented data only; no external agent instructions, autonomous deployment or claims of subjective consciousness.",
+  "dimensions": [
+    {
+      "id": "INFORMATIO",
+      "name": "Information",
+      "operationalization": "quality, provenance, coverage"
+    },
+    {
+      "id": "RELATIO",
+      "name": "Relations",
+      "operationalization": "dependency graph, connectivity, transfer"
+    },
+    {
+      "id": "MEMORIA",
+      "name": "Memory",
+      "operationalization": "retention, retrieval, recovery"
+    },
+    {
+      "id": "TEMPUS",
+      "name": "Time",
+      "operationalization": "generations, accumulated change"
+    },
+    {
+      "id": "ADAPTATIO",
+      "name": "Adaptation",
+      "operationalization": "reciprocal agent/environment updates"
+    },
+    {
+      "id": "EMERGENTIA",
+      "name": "Emergence",
+      "operationalization": "incremental effects beyond matched controls"
+    },
+    {
+      "id": "INTENTIO",
+      "name": "Intent",
+      "operationalization": "declared objectives, consent, versioned governance"
+    },
+    {
+      "id": "IDENTITAS",
+      "name": "Identity",
+      "operationalization": "operational continuity, not personal identity"
+    },
+    {
+      "id": "EXPERIENS",
+      "name": "Subjective experience",
+      "operationalization": "open question; no sufficient metric established"
+    }
+  ],
+  "formal_model": {
+    "environment": [
+      "G_t: graph of verified knowledge and dependencies",
+      "M_t: versioned memory",
+      "R_t: declared transformation and access rules",
+      "P_t: resources and budget"
+    ],
+    "agent_state": "S_t",
+    "updates": [
+      "S_(t+1)=F(S_t,A_t)",
+      "A_(t+1)=H(A_t,S_t,U_t)"
+    ],
+    "human_input": "U_t, explicitly authorized",
+    "measurement": "delta = E[score_live - score_control] under matched resource budgets; report tradeoffs, not universal superiority"
+  },
+  "claims": [
+    {
+      "id": "H1",
+      "kind": "testable",
+      "text": "Live shared verified knowledge improves cumulative discoveries on tasks with dependencies over private memory at equal attempt budget.",
+      "falsifier": "No practically meaningful paired advantage across preregistered graph families and held-out tasks."
+    },
+    {
+      "id": "H2",
+      "kind": "testable",
+      "text": "Exchange timing affects knowledge transfer.",
+      "falsifier": "No advantage of live over batched exchange when bandwidth and computation are matched."
+    },
+    {
+      "id": "H3",
+      "kind": "testable",
+      "text": "Coordination overhead can reduce or reverse gains.",
+      "falsifier": "No systematic relationship across varied measured overhead and task topology."
+    },
+    {
+      "id": "H4",
+      "kind": "open_question",
+      "text": "Whether a persistent cognitive ecology contributes to subjective experience.",
+      "falsifier": "No accepted direct test; distinguish functional indicators from phenomenal experience."
+    }
+  ],
+  "experiment": {
+    "id": "TAC-001",
+    "kind": "synthetic_toy_model",
+    "seeds": 40,
+    "budget_per_run": 240,
+    "conditions": [
+      "private",
+      "batched",
+      "live",
+      "live_cost"
+    ],
+    "negative_control": "independent dependency-free tasks",
+    "metrics": [
+      "distinct verified discoveries",
+      "held-out prerequisite coverage",
+      "attempts",
+      "budget"
+    ],
+    "limitations": [
+      "Oracle and graph are engineered",
+      "No language models or conscious agents",
+      "No inference to human cognition",
+      "No test of general superiority"
+    ],
+    "files": [
+      "experiment.py",
+      "results/runs.csv",
+      "results/summary.json"
+    ]
+  },
+  "governance": {
+    "data": "authorized, consented, minimal",
+    "network": "experiment offline; no external access",
+    "actions": "bounded, reversible, human accountable",
+    "contributors": "opt-in, transparent aims",
+    "stop": "resource caps and manual stop",
+    "evaluation": "independent replication, publish negative findings"
+  },
+  "relationships": [
+    [
+      "Dimensione ∞",
+      "experimental persistent environment"
+    ],
+    [
+      "SEME",
+      "learning and memory"
+    ],
+    [
+      "ONDA",
+      "bounded transformation"
+    ],
+    [
+      "AGORÀ",
+      "decision records"
+    ],
+    [
+      "EDEN",
+      "observation and audit"
+    ],
+    [
+      "GENESI",
+      "creation and testing"
+    ],
+    [
+      "EMERGENTIA",
+      "study of unexpected properties"
+    ],
+    [
+      "Raffaello",
+      "narrative role and interoperable project identity"
+    ]
+  ],
+  "references": [
+    "https://doi.org/10.3389/fnint.2021.734930",
+    "https://doi.org/10.1111/mila.12330",
+    "https://doi.org/10.1016/j.cogsys.2007.06.009",
+    "https://arxiv.org/abs/2608.26081",
+    "https://doi.org/10.1016/j.tics.2025.10.011",
+    "https://doi.org/10.1093/analys/58.1.7"
+  ],
+  "rights": "Copyright 2026 Claudio Terzi. Public reading and lawful scholarly quotation; reuse license not yet selected. No patent or novelty claim."
+}
