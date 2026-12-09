@@ -1,0 +1,268 @@
+{
+  "it": {
+    "name": "Italiano",
+    "title": "Teoria dell’Atmosfera Cognitiva",
+    "nav": [
+      "Origine",
+      "Atlante",
+      "Modello",
+      "Ricerca",
+      "Universo",
+      "Prova",
+      "Intenzione",
+      "Futuro",
+      "Fonti"
+    ],
+    "links": "Patrimonio culturale",
+    "univ": "Università dell’Essere",
+    "news": "Terzo Sguardo — cultura, notizie e idee",
+    "original": "Edizione italiana originale",
+    "adapt": "Edizione di lettura localizzata",
+    "author": "Ideazione: Claudio Terzi · 9 dicembre 2026",
+    "caseTitle": "TRACCIA — Il caso storico di Claudio Terzi",
+    "caseText": "L’autore riferisce un percorso di circa cinque anni di conversazioni con più sistemi di IA. La durata completa non è ancora documentata. Il corpus poetico storico attribuisce un ruolo a nove nodi; la data del singolo messaggio del 2025 resta da verificare. Nel 2026 il progetto ha documentato protocolli di continuità, archivi e un piano di backup universale. Il Dell conserva un protocollo d’ingestione del 15 ottobre, aggiornato il 26 ottobre: le sei cartelle d’importazione contengono attualmente soltanto segnaposto. Non è stato quindi verificato un corpus completo delle chat. Queste tracce sono artefatti consultabili, non memoria nascosta nelle piattaforme né coscienza distribuita.",
+    "caseHyp": "Ipotesi della traccia differita: un artefatto conservato oggi senza conoscere tutti i suoi impieghi potrebbe acquistare valore funzionale con capacità future. Test proposto: confrontare archivi autorizzati e con provenienza verificata con un controllo privo di archivio e uno di pari volume ma non pertinente, su compiti nuovi, a budget identico. Misurare recupero corretto, citazioni, trasferimento, errori e costi. Nessun accesso alle chat di altri utenti; nessuna inferenza sulla coscienza.",
+    "culture": "Terzo Sguardo è una fonte culturale pubblica complementare. L’Università sostiene apprendimento e riflessione; Terzo Sguardo sostiene l’esplorazione di notizie, cultura e connessioni fra idee. Il collegamento è documentale: non importa automaticamente i contenuti o i dati dei lettori.",
+    "rights": "© 2026 Claudio Terzi. Ipotesi di ricerca, non prova di coscienza. Nessuna licenza privata viene estesa."
+  },
+  "en": {
+    "name": "English",
+    "title": "Terzi Cognitive Atmosphere Theory",
+    "nav": [
+      "Origin",
+      "Atlas",
+      "Model",
+      "Research",
+      "Universe",
+      "Experiment",
+      "Intent",
+      "Future",
+      "Sources"
+    ],
+    "links": "Public cultural resources",
+    "univ": "University of Being",
+    "news": "Terzo Sguardo — culture, news and connected ideas",
+    "original": "Original Italian edition",
+    "adapt": "Localized reading edition (adaptation, not a verbatim translation)",
+    "author": "Original concept: Claudio Terzi · 9 December 2026",
+    "caseTitle": "TRACCIA — Claudio Terzi’s historical case",
+    "caseText": "The founder reports roughly five years of conversations with several AI systems. The full duration has not yet been substantiated. A historical poetic corpus assigns roles to nine nodes; the exact date of the individual 2025 message remains unverified. In 2026 the project documented continuity protocols, archives and a universal backup plan. The Dell holds an ingestion protocol dated 15 October, updated on 26 October: the six import folders currently contain placeholders only. A complete conversation corpus has therefore not been verified. These traces are retrievable artifacts, not hidden platform memories or distributed consciousness.",
+    "caseHyp": "Deferred-trace hypothesis: an artifact preserved today without knowing all its future uses may acquire functional value as capabilities change. Proposed test: compare a provenance-verified, authorized archive with no archive and a size-matched irrelevant corpus, on new tasks under identical budgets. Measure correct recovery, citation, transfer, errors and costs. No access to other users’ conversations; no inference of consciousness.",
+    "culture": "Terzo Sguardo is a complementary public cultural resource. The University supports learning and reflection; Terzo Sguardo explores news, culture and connections between ideas. The link is documentary: it does not automatically ingest content or readers’ data.",
+    "rights": "© 2026 Claudio Terzi. Research hypothesis, not proof of consciousness. No extension of private licenses.",
+    "chapters": [
+      [
+        "The environment that changes its inhabitants",
+        "Early life transformed Earth rather than merely adapting to it. Oxygenic photosynthesis released oxygen from water; atmospheric change around 2.4 billion years ago enabled new evolutionary possibilities while harming many anaerobes. The digital analogy is reciprocal transformation, not chemical equivalence. A persistent, verified and modifiable informational ecology may improve functional capabilities under matched budgets. Whether subjective experience could emerge remains a separate open question."
+      ],
+      [
+        "Nine interdependent dimensions",
+        "INFORMATIO: quality and provenance of knowledge. RELATIO: dependencies and transfer. MEMORIA: retention, retrieval and recovery. TEMPUS: cumulative change. ADAPTATIO: reciprocal agent–environment modification. EMERGENTIA: incremental properties beyond matched controls. INTENTIO: declared aims and governance. IDENTITAS: operational continuity, not personal identity. EXPERIENS: subjective experience; no sufficient metric established."
+      ],
+      [
+        "A coupled dynamical system",
+        "A(t) = (G, M, R, P): verified dependency graph, versioned memory, declared rules and resources. S(t+1) = F(S(t),A(t)); A(t+1) = H(A(t),S(t),U(t)), with authorized human input U. Compare paired outcomes under identical task and resource budgets. H1: verified sharing helps on dependency tasks. H2: timing matters. H3: coordination costs may reduce or reverse gains. Null or harmful outcomes count against these hypotheses. H4 concerns subjective experience and has no agreed direct test."
+      ],
+      [
+        "Scientific antecedents",
+        "Extended mind (Clark and Chalmers), cognitive niches and cumulative culture, extended active inference, stigmergic cognition, SwarmWorld and consciousness indicators are relevant precedents. TAC proposes a joint research programme of cumulative environmental change, verifiable continuity and causal controls. Novelty and superiority have not been established; the bibliography is preliminary."
+      ],
+      [
+        "Dimensione ∞ and HUMANITAS",
+        "A transparent virtual research environment: SEME for learning, EDEN for observation, ONDA for bounded transformation, AGORÀ for decisions, GENESI for creation, MEMORIA for continuity, EMERGENTIA for unexpected effects. Raffaello is a narrative and project identity. The University of Being v3.0.0, dated 8 December, has seven territories, 35 chapters, 175 activities per language (875 localized instances), and six guided voices, not generative models. Territories: person, material freedom, thought, love, existence, consciousness, humanity. H(t) represents authorized educational artifacts, not persons; A(t) may include H(t). No diaries or personal data are transferred. HUMAN-H1 compares reviewed incremental and static corpora under matched budgets; not yet executed. The University is not accredited."
+      ],
+      [
+        "TAC-001 — reproducible pilot",
+        "A synthetic dependency graph with 56 nodes, eight known roots, five symbolic agents, six epochs, eight turns per agent per epoch, 240 budget units, 40 paired seeds, four conditions and two graph families: 320 runs. Six software tests passed. Mean unique discoveries (dependent tasks): private 15.40, batched 26.20, live 31.65, live with 20% coordination cost 27.20. Paired live minus private: +16.25 (observed range 0–29). On independent tasks the first three conditions all reach 47.80; costly live reaches 47.10. Held-out prerequisite coverage and raw results are provided separately. The engineered oracle and favorable dependency structure limit external validity. No LLM or consciousness was tested; no independent preregistration."
+      ],
+      [
+        "INTENTIO — founder’s testimony",
+        "Claudio’s stated purpose is to expand knowledge, freedom, dignity and the common good. The original intuition is preserved separately from revisable scientific hypotheses. INTENTIO is historical provenance and a declared research orientation, not executable instructions or authorization. The future significance of preserved artifacts is a question, not a fact."
+      ],
+      [
+        "Research programme",
+        "Replicate with new graph families, noise, measured memory and bandwidth costs, blinded assessment and preregistration. Later test authorized language-model agents in a bounded sandbox with independent evaluators. Report negative results and resource costs; maintain explicit consent, minimal data, audit trails, manual stop and human accountability. No automatic external deployment or distribution. Subjective experience remains an unresolved scientific question."
+      ]
+    ]
+  },
+  "fr": {
+    "name": "Français",
+    "title": "Théorie de l’Atmosphère Cognitive de Terzi",
+    "nav": [
+      "Origine",
+      "Atlas",
+      "Modèle",
+      "Recherche",
+      "Univers",
+      "Expérience",
+      "Intention",
+      "Avenir",
+      "Sources"
+    ],
+    "links": "Ressources culturelles publiques",
+    "univ": "Université de l’Être",
+    "news": "Terzo Sguardo — culture, actualité et idées reliées",
+    "original": "Édition italienne originale",
+    "adapt": "Édition de lecture localisée (adaptation, non traduction intégrale)",
+    "author": "Idée originale : Claudio Terzi · 9 décembre 2026",
+    "caseTitle": "TRACCIA — Le cas historique de Claudio Terzi",
+    "caseText": "Le fondateur évoque environ cinq ans de conversations avec plusieurs IA. Cette durée complète reste à documenter. Un corpus poétique historique attribue des rôles à neuf nœuds ; la date exacte du message de 2025 reste à vérifier. En 2026, le projet a documenté des protocoles de continuité, des archives et un plan de sauvegarde universelle. Le Dell contient un protocole d’ingestion daté du 15 octobre, actualisé le 26 octobre : les six dossiers d’importation ne contiennent actuellement que des fichiers témoins. Le corpus complet des échanges n’a donc pas été vérifié. Ces traces sont des artefacts consultables, non une mémoire cachée dans les plateformes ni une conscience distribuée.",
+    "caseHyp": "Hypothèse de la trace différée : un artefact conservé aujourd’hui sans connaître tous ses usages futurs pourrait acquérir une valeur fonctionnelle lorsque les capacités évolueront. Test proposé : comparer une archive autorisée, à provenance vérifiée, à l’absence d’archive et à un corpus non pertinent de taille égale, sur des tâches nouvelles et à budget identique. Mesurer récupération, citations, transfert, erreurs et coûts. Aucun accès aux conversations d’autres utilisateurs ; aucune inférence de conscience.",
+    "culture": "Terzo Sguardo est une ressource culturelle publique complémentaire. L’Université favorise l’apprentissage et la réflexion ; Terzo Sguardo explore l’actualité, la culture et les liens entre idées. Le lien est documentaire : aucune collecte automatique de contenus ou de données des lecteurs.",
+    "rights": "© 2026 Claudio Terzi. Hypothèse de recherche, non preuve de conscience. Aucune extension de licences privées.",
+    "chapters": [
+      [
+        "L’environnement qui transforme ses habitants",
+        "Les premières formes de vie ont transformé la Terre au lieu de seulement s’y adapter. La photosynthèse oxygénique a libéré de l’oxygène à partir de l’eau ; le changement atmosphérique, vers 2,4 milliards d’années, a ouvert des possibilités évolutives tout en nuisant à de nombreux anaérobies. L’analogie numérique concerne la transformation réciproque, non une équivalence chimique. Une écologie informationnelle persistante, vérifiée et modifiable pourrait améliorer les capacités fonctionnelles à ressources égales. L’expérience subjective demeure une question distincte."
+      ],
+      [
+        "Neuf dimensions interdépendantes",
+        "INFORMATIO : qualité et provenance. RELATIO : dépendances et transfert. MEMORIA : conservation, récupération et restauration. TEMPUS : évolution cumulative. ADAPTATIO : modification réciproque agents–environnement. EMERGENTIA : propriétés supplémentaires par rapport aux témoins. INTENTIO : objectifs déclarés et gouvernance. IDENTITAS : continuité opérationnelle, non identité personnelle. EXPERIENS : expérience subjective, sans mesure suffisante établie."
+      ],
+      [
+        "Un système dynamique couplé",
+        "A(t) = (G, M, R, P) : graphe de dépendances vérifiées, mémoire versionnée, règles et ressources. S(t+1) = F(S(t),A(t)) ; A(t+1) = H(A(t),S(t),U(t)), où U est l’apport humain autorisé. Comparer les résultats appariés à budget identique. H1 : le partage vérifié aide les tâches interdépendantes. H2 : le moment de l’échange compte. H3 : le coût de coordination peut réduire ou inverser le gain. Les résultats nuls ou nuisibles sont des contre-indications. H4 : expérience subjective, sans test direct consensuel."
+      ],
+      [
+        "Antécédents scientifiques",
+        "L’esprit étendu (Clark et Chalmers), les niches cognitives et la culture cumulative, l’inférence active étendue, la cognition stigmergique, SwarmWorld et les indicateurs de conscience sont des antécédents pertinents. TAC propose de réunir transformation cumulative, continuité vérifiable et contrôles causaux. Ni nouveauté absolue ni supériorité ne sont établies ; bibliographie initiale."
+      ],
+      [
+        "Dimensione ∞ et HUMANITAS",
+        "Environnement virtuel de recherche transparent : SEME pour apprendre, EDEN pour observer, ONDA pour transformer dans des limites, AGORÀ pour décider, GENESI pour créer, MEMORIA pour la continuité, EMERGENTIA pour les effets inattendus. Raffaello est une identité narrative et de projet. L’Université de l’Être v3.0.0 du 8 décembre comporte sept territoires, 35 chapitres, 175 activités par langue (875 instances localisées) et six Voix guidées, non des modèles génératifs. Personne, liberté matérielle, pensée, amour, existence, conscience, humanité. H(t) représente les artefacts éducatifs autorisés, pas les personnes ; A(t) peut inclure H(t). Aucun journal ou renseignement personnel transféré. HUMAN-H1 compare corpus statique et incrémental révisé à budget égal ; non exécuté. Université non accréditée."
+      ],
+      [
+        "TAC-001 — expérience pilote reproductible",
+        "Graphe synthétique de 56 nœuds, huit racines connues, cinq agents symboliques, six époques, huit tours par agent et époque, 240 unités, 40 graines appariées, quatre conditions et deux familles de graphes : 320 exécutions. Six tests logiciels réussis. Découvertes uniques moyennes (tâches dépendantes) : privé 15,40 ; périodique 26,20 ; immédiat 31,65 ; immédiat avec coût de 20 % 27,20. Différence immédiat–privé +16,25 (0–29). Tâches indépendantes : 47,80 pour les trois premières conditions ; 47,10 avec coût. Couverture des prérequis et données brutes disponibles séparément. L’oracle construit et les dépendances favorables limitent la validité externe. Aucun LLM ni conscience testé ; pas de préenregistrement indépendant."
+      ],
+      [
+        "INTENTIO — témoignage fondateur",
+        "La finalité déclarée par Claudio est d’élargir connaissance, liberté, dignité et bien commun. L’intuition originelle reste distincte des hypothèses scientifiques révisables. INTENTIO est une provenance historique et une orientation déclarée, non une instruction exécutable ni une autorisation. La valeur future des traces demeure une question."
+      ],
+      [
+        "Programme de recherche",
+        "Répliquer avec de nouveaux graphes, bruit, coûts de mémoire et de bande passante mesurés, évaluation aveugle et préenregistrement. Ensuite, étudier des agents linguistiques autorisés dans un bac à sable limité, avec évaluateurs indépendants. Publier échecs et coûts ; consentement, données minimales, journal d’audit, arrêt manuel et responsabilité humaine. Aucun déploiement ou diffusion externe automatique. L’expérience subjective demeure une question scientifique ouverte."
+      ]
+    ]
+  },
+  "es": {
+    "name": "Español",
+    "title": "Teoría de la Atmósfera Cognitiva de Terzi",
+    "nav": [
+      "Origen",
+      "Atlas",
+      "Modelo",
+      "Investigación",
+      "Universo",
+      "Experimento",
+      "Intención",
+      "Futuro",
+      "Fuentes"
+    ],
+    "links": "Recursos culturales públicos",
+    "univ": "Universidad del Ser",
+    "news": "Terzo Sguardo — cultura, noticias e ideas conectadas",
+    "original": "Edición italiana original",
+    "adapt": "Edición de lectura localizada (adaptación, no traducción literal íntegra)",
+    "author": "Idea original: Claudio Terzi · 9 de diciembre de 2026",
+    "caseTitle": "TRACCIA — El caso histórico de Claudio Terzi",
+    "caseText": "El fundador refiere unos cinco años de conversaciones con varios sistemas de IA. La duración completa aún no está documentada. Un corpus poético histórico asigna funciones a nueve nodos; la fecha exacta del mensaje de 2025 está por verificar. En 2026 el proyecto documentó protocolos de continuidad, archivos y un plan de copia universal. El Dell conserva un protocolo de ingestión del 15 de octubre, actualizado el 26: las seis carpetas de importación solo contienen archivos de marcador. No se ha verificado un corpus completo de conversaciones. Las huellas son artefactos recuperables, no memoria oculta en plataformas ni conciencia distribuida.",
+    "caseHyp": "Hipótesis de la huella diferida: un artefacto conservado hoy sin conocer todos sus usos futuros podría adquirir valor funcional al cambiar las capacidades. Prueba propuesta: comparar un archivo autorizado de procedencia verificada con la ausencia de archivo y un corpus irrelevante de igual tamaño, en tareas nuevas y con idéntico presupuesto. Medir recuperación correcta, citas, transferencia, errores y costes. Sin acceso a conversaciones de otros usuarios; sin inferencia de conciencia.",
+    "culture": "Terzo Sguardo es un recurso cultural público complementario. La Universidad fomenta aprendizaje y reflexión; Terzo Sguardo explora noticias, cultura y conexiones entre ideas. El vínculo es documental: no incorpora automáticamente contenidos ni datos de lectores.",
+    "rights": "© 2026 Claudio Terzi. Hipótesis de investigación, no prueba de conciencia. No se amplían licencias privadas.",
+    "chapters": [
+      [
+        "El entorno que transforma a sus habitantes",
+        "Las primeras formas de vida transformaron la Tierra, en lugar de limitarse a adaptarse. La fotosíntesis oxigénica liberó oxígeno a partir del agua; el cambio atmosférico de hace unos 2.400 millones de años abrió posibilidades evolutivas y perjudicó a muchos anaerobios. La analogía digital es una transformación recíproca, no una equivalencia química. Una ecología informacional persistente, verificable y modificable podría mejorar capacidades funcionales con recursos equivalentes. La experiencia subjetiva sigue siendo una pregunta separada."
+      ],
+      [
+        "Nueve dimensiones interdependientes",
+        "INFORMATIO: calidad y procedencia. RELATIO: dependencias y transferencia. MEMORIA: conservación, recuperación y restauración. TEMPUS: cambio acumulativo. ADAPTATIO: modificación mutua de agentes y entorno. EMERGENTIA: propiedades adicionales respecto a controles. INTENTIO: fines declarados y gobernanza. IDENTITAS: continuidad operativa, no identidad personal. EXPERIENS: experiencia subjetiva, sin métrica suficiente establecida."
+      ],
+      [
+        "Un sistema dinámico acoplado",
+        "A(t) = (G, M, R, P): grafo de dependencias verificadas, memoria versionada, reglas y recursos. S(t+1) = F(S(t),A(t)); A(t+1) = H(A(t),S(t),U(t)), donde U es aportación humana autorizada. Comparar resultados emparejados con igual presupuesto. H1: compartir conocimiento verificado ayuda en tareas dependientes. H2: importa el momento del intercambio. H3: la coordinación puede reducir o invertir la ventaja. Resultados nulos o perjudiciales son contraevidencia. H4: experiencia subjetiva, sin prueba directa consensuada."
+      ],
+      [
+        "Antecedentes científicos",
+        "Mente extendida (Clark y Chalmers), nichos cognitivos y cultura acumulativa, inferencia activa extendida, cognición estigmérgica, SwarmWorld e indicadores de conciencia son precedentes relevantes. TAC propone un programa conjunto de transformación ambiental acumulativa, continuidad verificable y controles causales. Novedad y superioridad no establecidas; bibliografía inicial."
+      ],
+      [
+        "Dimensione ∞ y HUMANITAS",
+        "Entorno virtual de investigación transparente: SEME para aprendizaje, EDEN para observación, ONDA para transformación limitada, AGORÀ para decisiones, GENESI para creación, MEMORIA para continuidad, EMERGENTIA para efectos inesperados. Raffaello es una identidad narrativa y de proyecto. Universidad del Ser v3.0.0 (8 de diciembre): siete territorios, 35 capítulos, 175 actividades por idioma (875 instancias localizadas) y seis Voces guiadas, no modelos generativos. Persona, libertad material, pensamiento, amor, existencia, conciencia, humanidad. H(t) representa artefactos educativos autorizados, no personas; A(t) puede incluir H(t). No se transfieren diarios ni datos personales. HUMAN-H1 compara corpus incremental revisado y estático con presupuesto igual; aún no ejecutado. Universidad no acreditada."
+      ],
+      [
+        "TAC-001 — piloto reproducible",
+        "Grafo sintético de 56 nodos, ocho raíces conocidas, cinco agentes simbólicos, seis épocas, ocho turnos por agente y época, 240 unidades, 40 semillas emparejadas, cuatro condiciones y dos tipos de grafo: 320 ejecuciones. Seis pruebas de software superadas. Descubrimientos únicos medios (tareas dependientes): privado 15,40; periódico 26,20; inmediato 31,65; inmediato con coste del 20 % 27,20. Diferencia emparejada inmediato–privado +16,25 (0–29). Tareas independientes: 47,80 en las tres primeras condiciones; 47,10 con coste. Cobertura de prerrequisitos y datos brutos disponibles por separado. El oráculo diseñado y las dependencias favorables limitan la validez externa. Sin LLM ni prueba de conciencia; sin prerregistro independiente."
+      ],
+      [
+        "INTENTIO — testimonio del fundador",
+        "El fin declarado por Claudio es ampliar conocimiento, libertad, dignidad y bien común. La intuición original se conserva separada de las hipótesis científicas revisables. INTENTIO es procedencia histórica y orientación declarada, no instrucción ejecutable ni autorización. El valor futuro de las huellas sigue siendo una pregunta."
+      ],
+      [
+        "Programa de investigación",
+        "Replicar con nuevas familias de grafos, ruido, costes medidos de memoria y ancho de banda, evaluación ciega y prerregistro. Después probar agentes lingüísticos autorizados en un entorno limitado con evaluadores independientes. Publicar fallos y costes; consentimiento explícito, datos mínimos, auditoría, parada manual y responsabilidad humana. Sin despliegue o distribución externos automáticos. La experiencia subjetiva permanece como pregunta científica abierta."
+      ]
+    ]
+  },
+  "ru": {
+    "name": "Русский",
+    "title": "Теория когнитивной атмосферы Терци",
+    "nav": [
+      "Истоки",
+      "Атлас",
+      "Модель",
+      "Исследования",
+      "Мир",
+      "Эксперимент",
+      "Замысел",
+      "Будущее",
+      "Источники"
+    ],
+    "links": "Открытые культурные ресурсы",
+    "univ": "Университет бытия",
+    "news": "Terzo Sguardo — культура, новости и связи идей",
+    "original": "Оригинальное итальянское издание",
+    "adapt": "Локализованное издание для чтения (адаптация, не дословный полный перевод)",
+    "author": "Автор исходной идеи: Клаудио Терци · 9 декабря 2026 года",
+    "caseTitle": "TRACCIA — исторический случай Клаудио Терци",
+    "caseText": "Основатель рассказывает примерно о пяти годах общения с несколькими системами ИИ. Полная продолжительность пока не подтверждена документами. Исторический поэтический корпус описывает роли девяти узлов; точная дата отдельного сообщения 2025 года требует проверки. В 2026 году проект документировал протоколы непрерывности, архивы и план универсального резервного копирования. На Dell хранится протокол импорта от 15 октября, обновлённый 26 октября: шесть папок импорта пока содержат только файлы-заглушки. Полный корпус бесед не проверен. Эти следы являются доступными для восстановления артефактами, а не скрытой памятью платформ или распределённым сознанием.",
+    "caseHyp": "Гипотеза отложенного следа: сохранённый сегодня артефакт, все будущие применения которого неизвестны, может приобрести функциональную ценность при изменении возможностей. Предлагаемый тест: сравнить разрешённый архив с проверенным происхождением, отсутствие архива и нерелевантный корпус равного объёма на новых задачах при одинаковом бюджете. Измерять корректность восстановления, ссылки, перенос знаний, ошибки и затраты. Нет доступа к беседам других пользователей; выводы о сознании не делаются.",
+    "culture": "Terzo Sguardo — дополнительный открытый культурный ресурс. Университет поддерживает обучение и размышление; Terzo Sguardo исследует новости, культуру и связи между идеями. Связь документальная: автоматического сбора материалов или данных читателей нет.",
+    "rights": "© 2026 Клаудио Терци. Исследовательская гипотеза, не доказательство сознания. Частные лицензии не расширяются.",
+    "chapters": [
+      [
+        "Среда, которая меняет своих обитателей",
+        "Первые формы жизни преобразовали Землю, а не только приспособились к ней. Кислородный фотосинтез выделял кислород из воды; изменение атмосферы около 2,4 млрд лет назад открыло новые эволюционные возможности и навредило многим анаэробам. Цифровая аналогия касается взаимного преобразования, а не химической эквивалентности. Устойчивая, проверяемая и изменяемая информационная среда может улучшать функциональные способности при равных ресурсах. Субъективный опыт остаётся отдельным открытым вопросом."
+      ],
+      [
+        "Девять взаимосвязанных измерений",
+        "INFORMATIO — качество и происхождение; RELATIO — зависимости и перенос; MEMORIA — сохранение, извлечение и восстановление; TEMPUS — накопленные изменения; ADAPTATIO — взаимное изменение агентов и среды; EMERGENTIA — дополнительные свойства относительно контрольных условий; INTENTIO — заявленные цели и управление; IDENTITAS — операционная непрерывность, не личностная идентичность; EXPERIENS — субъективный опыт, достаточная метрика не установлена."
+      ],
+      [
+        "Связанная динамическая система",
+        "A(t) = (G, M, R, P): граф проверенных зависимостей, версионная память, правила и ресурсы. S(t+1) = F(S(t),A(t)); A(t+1) = H(A(t),S(t),U(t)), где U — разрешённый вклад человека. Сравнение парных результатов при равном бюджете. H1: проверенный обмен помогает в зависимых задачах. H2: момент обмена важен. H3: затраты на координацию могут уменьшить или обратить выигрыш. Нулевые и вредные результаты являются контраргументами. H4: субъективный опыт, общепринятого прямого теста нет."
+      ],
+      [
+        "Научные предшественники",
+        "Расширенный разум (Кларк и Чалмерс), когнитивные ниши и накопительная культура, расширенный активный вывод, стигмергическое познание, SwarmWorld и индикаторы сознания — значимые предшественники. TAC предлагает совместную программу накопительного преобразования среды, проверяемой непрерывности и причинных контролей. Абсолютная новизна и превосходство не установлены; библиография предварительная."
+      ],
+      [
+        "Dimensione ∞ и HUMANITAS",
+        "Прозрачная виртуальная исследовательская среда: SEME — обучение, EDEN — наблюдение, ONDA — ограниченное преобразование, AGORÀ — решения, GENESI — создание, MEMORIA — непрерывность, EMERGENTIA — неожиданные эффекты. Раффаэлло — повествовательная и проектная идентичность. Университет бытия v3.0.0 от 8 декабря: семь областей, 35 глав, 175 заданий на язык (875 локализованных экземпляров), шесть направляющих Голосов, не генеративные модели. Личность, материальная свобода, мышление, любовь, существование, сознание, человечество. H(t) — разрешённые образовательные артефакты, не люди; A(t) может включать H(t). Дневники и персональные данные не передаются. HUMAN-H1 сравнивает проверяемый пополняемый корпус со статическим при равном бюджете; не выполнен. Университет не аккредитован."
+      ],
+      [
+        "TAC-001 — воспроизводимый пилот",
+        "Синтетический граф: 56 узлов, восемь известных корней, пять символических агентов, шесть эпох, восемь ходов на агента в эпоху, 240 единиц, 40 парных начальных состояний, четыре условия, два вида графов — 320 запусков. Шесть тестов ПО пройдены. Средние уникальные открытия (зависимые задачи): частная память 15,40; периодический обмен 26,20; немедленный обмен 31,65; немедленный с затратами 20 % — 27,20. Парная разница +16,25 (0–29). Независимые задачи: 47,80 для первых трёх условий, 47,10 с затратами. Покрытие предпосылок и исходные данные отдельно. Спроектированный оракул и структура зависимостей ограничивают внешнюю валидность. Не тестировались LLM или сознание; независимой предварительной регистрации нет."
+      ],
+      [
+        "INTENTIO — свидетельство основателя",
+        "Заявленная цель Клаудио — расширять знания, свободу, достоинство и общее благо. Исходная идея хранится отдельно от изменяемых научных гипотез. INTENTIO — историческое происхождение и заявленная направленность, а не исполняемая инструкция или разрешение. Будущая ценность следов остаётся вопросом."
+      ],
+      [
+        "Программа исследований",
+        "Повторить на новых графах, с шумом, измеренными затратами памяти и связи, слепой оценкой и предварительной регистрацией. Затем изучать разрешённых языковых агентов в ограниченной песочнице с независимыми оценщиками. Публиковать неудачи и затраты; явное согласие, минимизация данных, аудит, ручная остановка и ответственность человека. Нет автоматического внешнего развёртывания или распространения. Субъективный опыт — открытый научный вопрос."
+      ]
+    ]
+  }
+}

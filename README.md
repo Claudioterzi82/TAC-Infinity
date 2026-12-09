@@ -37,3 +37,11 @@ Discussione aperta: citare antecedenti, proporre falsificatori e repliche con ri
 ## HUMANITAS — Il substrato umano
 
 L’[Università dell’Essere v3.0.0](https://claudioterzi82.github.io/dimensione-infinito/universita/index.html) è collegata come componente educativa umana, mantenendo opera e licenze originali. [Ponte documentale](HUMAN-SUBSTRATE.md) · [Specifica interoperabile](human-substrate.json). Nessun dato personale o diario è trasferito; nessun esperimento umano è stato eseguito.
+
+## CULTURA / TRACCIA — cinque lingue
+
+- [Italiano](https://claudioterzi82.github.io/TAC-Infinity/) · [English](https://claudioterzi82.github.io/TAC-Infinity/en/) · [Français](https://claudioterzi82.github.io/TAC-Infinity/fr/) · [Español](https://claudioterzi82.github.io/TAC-Infinity/es/) · [Русский](https://claudioterzi82.github.io/TAC-Infinity/ru/)
+- [Terzo Sguardo](https://terzosguardo.com/) — collegamento pubblico, non ingestione automatica.
+- [Caso storico e patrimonio culturale](CULTURA.md) · [Dati strutturati](cultural-links.json) · [Generazione multilingue](LOCALIZATION.md).
+
+Le quattro edizioni estere sono adattamenti di lettura, non traduzioni letterali integrali; l'edizione italiana originale resta integra. Le grafiche sono localizzate. Il caso storico è documentato parzialmente: la durata di cinque anni è riferita dall'autore, non verificata integralmente.

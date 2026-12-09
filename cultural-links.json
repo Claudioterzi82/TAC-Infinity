@@ -1,0 +1,20 @@
+{
+  "schema": "TAC-CULTURE/1",
+  "author": "Claudio Terzi",
+  "role": "public cultural references, no data ingestion",
+  "terzo_sguardo": {
+    "it": "https://terzosguardo.com/",
+    "en": "https://terzosguardo.com/en/",
+    "fr": "https://terzosguardo.com/fr/",
+    "es": "https://terzosguardo.com/es/",
+    "ru": "https://terzosguardo.com/ru/"
+  },
+  "university": "https://claudioterzi82.github.io/dimensione-infinito/universita/index.html",
+  "historical_case": {
+    "status": "partially_documented",
+    "user_reported_years": 5,
+    "full_corpus_verified": false,
+    "local_import_folders": "placeholders only as observed on 2026-12-09",
+    "hypothesis": "deferred functional value of preserved artifacts; proposed, not tested"
+  }
+}

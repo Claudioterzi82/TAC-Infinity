@@ -189,5 +189,20 @@
     "university_source_commit": "d558d6d484367c5ca015e6cbe4101842bb6b946a",
     "data_transfer": false,
     "experiment": "HUMAN-H1 proposed, not executed"
+  },
+  "cultural_component": {
+    "id": "TAC-CULTURE/1",
+    "specification": "cultural-links.json",
+    "document": "CULTURA.md",
+    "public_resource": "https://terzosguardo.com/",
+    "role": "public cultural reference, not automatic ingestion",
+    "historical_case": "TRACCIA, deferred functional value hypothesis, not verified or tested",
+    "languages": [
+      "it",
+      "en",
+      "fr",
+      "es",
+      "ru"
+    ]
   }
 }

@@ -1,0 +1,318 @@
+{
+  "02-analogy": {
+    "en": {
+      "Atmosfera biologica": "Biological atmosphere",
+      "Organismi → ambiente fisico": "Organisms → physical environment",
+      "Atmosfera cognitiva": "Cognitive atmosphere",
+      "Contributi → ambiente informazionale": "Contributions → informational environment"
+    },
+    "fr": {
+      "Atmosfera biologica": "Atmosphère biologique",
+      "Organismi → ambiente fisico": "Organismes → milieu physique",
+      "Atmosfera cognitiva": "Atmosphère cognitive",
+      "Contributi → ambiente informazionale": "Contributions → milieu informationnel"
+    },
+    "es": {
+      "Atmosfera biologica": "Atmósfera biológica",
+      "Organismi → ambiente fisico": "Organismos → medio físico",
+      "Atmosfera cognitiva": "Atmósfera cognitiva",
+      "Contributi → ambiente informazionale": "Aportes → entorno informacional"
+    },
+    "ru": {
+      "Atmosfera biologica": "Биологическая атмосфера",
+      "Organismi → ambiente fisico": "Организмы → физическая среда",
+      "Atmosfera cognitiva": "Когнитивная атмосфера",
+      "Contributi → ambiente informazionale": "Вклад → информационная среда"
+    }
+  },
+  "04-feedback": {
+    "en": {
+      "S(t) — Agenti": "S(t) — Agents",
+      "Stato e capacità operative": "State and operational capacities",
+      "A(t) — Ambiente": "A(t) — Environment",
+      "Grafo · memoria · regole · risorse": "Graph · memory · rules · resources",
+      "U(t) · input autorizzato": "U(t) · authorized input"
+    },
+    "fr": {
+      "S(t) — Agenti": "S(t) — Agents",
+      "Stato e capacità operative": "État et capacités opérationnelles",
+      "A(t) — Ambiente": "A(t) — Environnement",
+      "Grafo · memoria · regole · risorse": "Graphe · mémoire · règles · ressources",
+      "U(t) · input autorizzato": "U(t) · apport autorisé"
+    },
+    "es": {
+      "S(t) — Agenti": "S(t) — Agentes",
+      "Stato e capacità operative": "Estado y capacidades operativas",
+      "A(t) — Ambiente": "A(t) — Entorno",
+      "Grafo · memoria · regole · risorse": "Grafo · memoria · reglas · recursos",
+      "U(t) · input autorizzato": "U(t) · aporte autorizado"
+    },
+    "ru": {
+      "S(t) — Agenti": "S(t) — Агенты",
+      "Stato e capacità operative": "Состояние и возможности",
+      "A(t) — Ambiente": "A(t) — Среда",
+      "Grafo · memoria · regole · risorse": "Граф · память · правила · ресурсы",
+      "U(t) · input autorizzato": "U(t) · разрешённый вклад"
+    }
+  },
+  "05-dimensione": {
+    "en": {
+      "Provenienza e finalità dichiarate": "Provenance and declared aims",
+      "Regole, consenso e verifica": "Rules, consent and verification",
+      "Apprendimento": "Learning",
+      "Osservazione": "Observation",
+      "Trasformazione": "Transformation",
+      "Decisione": "Decision",
+      "Creazione": "Creation",
+      "Continuità": "Continuity",
+      "ATMOSFERA COGNITIVA": "COGNITIVE ATMOSPHERE",
+      "Ambiente persistente e contributi autorizzati": "Persistent environment and authorized contributions",
+      "Valutazione delle proprietà inattese": "Evaluation of unexpected properties"
+    },
+    "fr": {
+      "Provenienza e finalità dichiarate": "Provenance et objectifs déclarés",
+      "Regole, consenso e verifica": "Règles, consentement et vérification",
+      "Apprendimento": "Apprentissage",
+      "Osservazione": "Observation",
+      "Trasformazione": "Transformation",
+      "Decisione": "Décision",
+      "Creazione": "Création",
+      "Continuità": "Continuité",
+      "ATMOSFERA COGNITIVA": "ATMOSPHÈRE COGNITIVE",
+      "Ambiente persistente e contributi autorizzati": "Milieu persistant et apports autorisés",
+      "Valutazione delle proprietà inattese": "Évaluation des propriétés inattendues"
+    },
+    "es": {
+      "Provenienza e finalità dichiarate": "Procedencia y fines declarados",
+      "Regole, consenso e verifica": "Reglas, consentimiento y verificación",
+      "Apprendimento": "Aprendizaje",
+      "Osservazione": "Observación",
+      "Trasformazione": "Transformación",
+      "Decisione": "Decisión",
+      "Creazione": "Creación",
+      "Continuità": "Continuidad",
+      "ATMOSFERA COGNITIVA": "ATMÓSFERA COGNITIVA",
+      "Ambiente persistente e contributi autorizzati": "Entorno persistente y aportes autorizados",
+      "Valutazione delle proprietà inattese": "Evaluación de propiedades inesperadas"
+    },
+    "ru": {
+      "Provenienza e finalità dichiarate": "Происхождение и заявленные цели",
+      "Regole, consenso e verifica": "Правила, согласие и проверка",
+      "Apprendimento": "Обучение",
+      "Osservazione": "Наблюдение",
+      "Trasformazione": "Преобразование",
+      "Decisione": "Решение",
+      "Creazione": "Создание",
+      "Continuità": "Непрерывность",
+      "ATMOSFERA COGNITIVA": "КОГНИТИВНАЯ АТМОСФЕРА",
+      "Ambiente persistente e contributi autorizzati": "Устойчивая среда и разрешённый вклад",
+      "Valutazione delle proprietà inattese": "Оценка неожиданных свойств"
+    }
+  },
+  "06-conditions": {
+    "en": {
+      "Privata": "Private",
+      "Nessuno scambio": "No exchange",
+      "240 unità": "240 units",
+      "Periodica": "Periodic",
+      "Scambio a fine epoca": "End-of-epoch exchange",
+      "Immediata": "Immediate",
+      "Conoscenza condivisa": "Shared knowledge",
+      "Con costo": "With cost",
+      "20% budget coordinazione": "20% coordination budget"
+    },
+    "fr": {
+      "Privata": "Privée",
+      "Nessuno scambio": "Sans échange",
+      "240 unità": "240 unités",
+      "Periodica": "Périodique",
+      "Scambio a fine epoca": "Échange en fin d’époque",
+      "Immediata": "Immédiate",
+      "Conoscenza condivisa": "Savoir partagé",
+      "Con costo": "Avec coût",
+      "20% budget coordinazione": "20 % pour la coordination"
+    },
+    "es": {
+      "Privata": "Privada",
+      "Nessuno scambio": "Sin intercambio",
+      "240 unità": "240 unidades",
+      "Periodica": "Periódica",
+      "Scambio a fine epoca": "Intercambio al fin de época",
+      "Immediata": "Inmediata",
+      "Conoscenza condivisa": "Conocimiento compartido",
+      "Con costo": "Con coste",
+      "20% budget coordinazione": "20 % para coordinación"
+    },
+    "ru": {
+      "Privata": "Частная",
+      "Nessuno scambio": "Без обмена",
+      "240 unità": "240 единиц",
+      "Periodica": "Периодическая",
+      "Scambio a fine epoca": "Обмен в конце эпохи",
+      "Immediata": "Немедленная",
+      "Conoscenza condivisa": "Общее знание",
+      "Con costo": "С затратами",
+      "20% budget coordinazione": "20% на координацию"
+    }
+  },
+  "09-evidence": {
+    "en": {
+      "01 · Intuizione": "01 · Intuition",
+      "Domanda e attribuzione": "Question and attribution",
+      "02 · Modello": "02 · Model",
+      "Specifica e falsificatori": "Specification and falsifiers",
+      "03 · Pilota": "03 · Pilot",
+      "Prototipo sintetico eseguito": "Synthetic prototype tested",
+      "04 · Replica": "04 · Replication",
+      "Da eseguire, indipendente": "Independent, pending",
+      "05 · Validità esterna": "05 · External validity",
+      "Da studiare in altri ambienti": "Other settings, pending",
+      "Esperienza soggettiva: domanda distinta, senza verdetto": "Subjective experience: separate question, no verdict"
+    },
+    "fr": {
+      "01 · Intuizione": "01 · Intuition",
+      "Domanda e attribuzione": "Question et attribution",
+      "02 · Modello": "02 · Modèle",
+      "Specifica e falsificatori": "Spécification et réfutations",
+      "03 · Pilota": "03 · Pilote",
+      "Prototipo sintetico eseguito": "Prototype synthétique testé",
+      "04 · Replica": "04 · Réplication",
+      "Da eseguire, indipendente": "Indépendante, à faire",
+      "05 · Validità esterna": "05 · Validité externe",
+      "Da studiare in altri ambienti": "Autres milieux, à étudier",
+      "Esperienza soggettiva: domanda distinta, senza verdetto": "Expérience subjective : question distincte, sans verdict"
+    },
+    "es": {
+      "01 · Intuizione": "01 · Intuición",
+      "Domanda e attribuzione": "Pregunta y atribución",
+      "02 · Modello": "02 · Modelo",
+      "Specifica e falsificatori": "Especificación y refutación",
+      "03 · Pilota": "03 · Piloto",
+      "Prototipo sintetico eseguito": "Prototipo sintético probado",
+      "04 · Replica": "04 · Réplica",
+      "Da eseguire, indipendente": "Independiente, pendiente",
+      "05 · Validità esterna": "05 · Validez externa",
+      "Da studiare in altri ambienti": "Otros entornos, por estudiar",
+      "Esperienza soggettiva: domanda distinta, senza verdetto": "Experiencia subjetiva: pregunta distinta, sin veredicto"
+    },
+    "ru": {
+      "01 · Intuizione": "01 · Интуиция",
+      "Domanda e attribuzione": "Вопрос и авторство",
+      "02 · Modello": "02 · Модель",
+      "Specifica e falsificatori": "Спецификация и опровержения",
+      "03 · Pilota": "03 · Пилот",
+      "Prototipo sintetico eseguito": "Прототип испытан",
+      "04 · Replica": "04 · Репликация",
+      "Da eseguire, indipendente": "Независимая, предстоит",
+      "05 · Validità esterna": "05 · Внешняя валидность",
+      "Da studiare in altri ambienti": "Другие среды, предстоит",
+      "Esperienza soggettiva: domanda distinta, senza verdetto": "Субъективный опыт: отдельный вопрос без вердикта"
+    }
+  },
+  "10-human-substrate": {
+    "en": {
+      "Università dell’Essere": "University of Being",
+      "Persone · apprendimento libero · sette territori": "People · free learning · seven territories",
+      "Conoscenza autorizzata": "Authorized knowledge",
+      "Materiali pubblici e contributi volontari": "Public material and voluntary contributions",
+      "Sfera privata": "Private sphere",
+      "Diari e dati personali esclusi": "Diaries and personal data excluded",
+      "H(t) · componente umana": "H(t) · human component",
+      "Corpus verificato e versionato": "Verified and versioned corpus",
+      "Atmosfera Cognitiva": "Cognitive Atmosphere",
+      "Ricerca, confronto, restituzione": "Research, comparison, feedback",
+      "Schema proposto · nessun trasferimento automatico di dati": "Proposed diagram · no automatic data transfer"
+    },
+    "fr": {
+      "Università dell’Essere": "Université de l’Être",
+      "Persone · apprendimento libero · sette territori": "Personnes · apprentissage libre · sept territoires",
+      "Conoscenza autorizzata": "Savoir autorisé",
+      "Materiali pubblici e contributi volontari": "Matériel public et apports volontaires",
+      "Sfera privata": "Sphère privée",
+      "Diari e dati personali esclusi": "Journaux et données personnelles exclus",
+      "H(t) · componente umana": "H(t) · composante humaine",
+      "Corpus verificato e versionato": "Corpus vérifié et versionné",
+      "Atmosfera Cognitiva": "Atmosphère cognitive",
+      "Ricerca, confronto, restituzione": "Recherche, comparaison, restitution",
+      "Schema proposto · nessun trasferimento automatico di dati": "Schéma proposé · aucun transfert automatique de données"
+    },
+    "es": {
+      "Università dell’Essere": "Universidad del Ser",
+      "Persone · apprendimento libero · sette territori": "Personas · aprendizaje libre · siete territorios",
+      "Conoscenza autorizzata": "Conocimiento autorizado",
+      "Materiali pubblici e contributi volontari": "Material público y aportes voluntarios",
+      "Sfera privata": "Esfera privada",
+      "Diari e dati personali esclusi": "Diarios y datos personales excluidos",
+      "H(t) · componente umana": "H(t) · componente humano",
+      "Corpus verificato e versionato": "Corpus verificado y versionado",
+      "Atmosfera Cognitiva": "Atmósfera cognitiva",
+      "Ricerca, confronto, restituzione": "Investigación, contraste, devolución",
+      "Schema proposto · nessun trasferimento automatico di dati": "Esquema propuesto · sin transferencia automática de datos"
+    },
+    "ru": {
+      "Università dell’Essere": "Университет бытия",
+      "Persone · apprendimento libero · sette territori": "Люди · свободное обучение · семь областей",
+      "Conoscenza autorizzata": "Разрешённое знание",
+      "Materiali pubblici e contributi volontari": "Открытые материалы и добровольный вклад",
+      "Sfera privata": "Частная сфера",
+      "Diari e dati personali esclusi": "Дневники и личные данные исключены",
+      "H(t) · componente umana": "H(t) · человеческая часть",
+      "Corpus verificato e versionato": "Проверенный версионный корпус",
+      "Atmosfera Cognitiva": "Когнитивная атмосфера",
+      "Ricerca, confronto, restituzione": "Исследование, сравнение, обратная связь",
+      "Schema proposto · nessun trasferimento automatico di dati": "Предлагаемая схема · без автоматической передачи данных"
+    }
+  },
+  "07-results-dependent": {
+    "en": {
+      "Privata · 15,40": "Private · 15.40",
+      "Periodica · 26,20": "Periodic · 26.20",
+      "Immediata · 31,65": "Immediate · 31.65",
+      "Immediata + costo · 27,20": "Immediate + cost · 27.20"
+    },
+    "fr": {
+      "Privata · 15,40": "Privée · 15,40",
+      "Periodica · 26,20": "Périodique · 26,20",
+      "Immediata · 31,65": "Immédiate · 31,65",
+      "Immediata + costo · 27,20": "Immédiate + coût · 27,20"
+    },
+    "es": {
+      "Privata · 15,40": "Privada · 15,40",
+      "Periodica · 26,20": "Periódica · 26,20",
+      "Immediata · 31,65": "Inmediata · 31,65",
+      "Immediata + costo · 27,20": "Inmediata + coste · 27,20"
+    },
+    "ru": {
+      "Privata · 15,40": "Частная · 15,40",
+      "Periodica · 26,20": "Периодическая · 26,20",
+      "Immediata · 31,65": "Немедленная · 31,65",
+      "Immediata + costo · 27,20": "Немедленная + затраты · 27,20"
+    }
+  },
+  "08-results-independent": {
+    "en": {
+      "Privata · 47,80": "Private · 47.80",
+      "Periodica · 47,80": "Periodic · 47.80",
+      "Immediata · 47,80": "Immediate · 47.80",
+      "Immediata + costo · 47,10": "Immediate + cost · 47.10"
+    },
+    "fr": {
+      "Privata · 47,80": "Privée · 47,80",
+      "Periodica · 47,80": "Périodique · 47,80",
+      "Immediata · 47,80": "Immédiate · 47,80",
+      "Immediata + costo · 47,10": "Immédiate + coût · 47,10"
+    },
+    "es": {
+      "Privata · 47,80": "Privada · 47,80",
+      "Periodica · 47,80": "Periódica · 47,80",
+      "Immediata · 47,80": "Inmediata · 47,80",
+      "Immediata + costo · 47,10": "Inmediata + coste · 47,10"
+    },
+    "ru": {
+      "Privata · 47,80": "Частная · 47,80",
+      "Periodica · 47,80": "Периодическая · 47,80",
+      "Immediata · 47,80": "Немедленная · 47,80",
+      "Immediata + costo · 47,10": "Немедленная + затраты · 47,10"
+    }
+  }
+}

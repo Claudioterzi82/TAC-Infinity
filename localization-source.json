@@ -1,0 +1,12 @@
+{
+  "canonical_source_sha256": "ad5c900e537cff1acb13c83b3574a135a8cf1073e4681352467601797d4a34ca",
+  "languages": [
+    "it",
+    "en",
+    "fr",
+    "es",
+    "ru"
+  ],
+  "status": "four localized reading adaptations; Italian canonical original; graphics localized; Latin identifiers preserved",
+  "update": "Run python build_locales.py after reviewed catalog updates; if canonical source changed use --review-source only after translation review. Run python build_locales.py --check to detect stale outputs. No external API or private-data access."
+}
