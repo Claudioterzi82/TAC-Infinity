@@ -71,7 +71,7 @@ if __name__=="__main__":
     else:
         if not 1<=a.seeds<=1000: p.error("seeds must be 1..1000")
         rows,summary=collect(a.seeds);d=Path(a.out);d.mkdir(exist_ok=True,parents=True)
-        (d/"summary.json").write_text(json.dumps({"seeds":a.seeds,"summary":summary},indent=2)+"\n",encoding="utf-8")
+        (d/"summary.json").write_text(json.dumps({"seeds":a.seeds,"summary":summary},indent=2)+"\n",encoding="utf-8",newline="\n")
         with (d/"runs.csv").open("w",encoding="utf-8",newline="") as f:
-            w=csv.DictWriter(f,fieldnames=rows[0]);w.writeheader();w.writerows(rows)
+            w=csv.DictWriter(f,fieldnames=rows[0],lineterminator="\n");w.writeheader();w.writerows(rows)
         print(json.dumps(summary,indent=2))

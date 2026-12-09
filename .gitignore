@@ -1,2 +1,8 @@
 __pycache__/
 *.pyc
+/_build_sources.py
+/_build_visual.py
+/_template.html
+/_qa.py
+/_finalize.py
+/_preview_*.png
