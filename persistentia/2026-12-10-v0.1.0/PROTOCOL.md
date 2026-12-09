@@ -1,0 +1,24 @@
+# PERSISTENTIA ∞ — Protocollo di ricerca, candidato 0.1.0
+
+Ideazione e direzione: Claudio Terzi. Proposta metodologica assistita da ChatGPT; valutazione consultiva TypeSafe JEV-1.14.0.
+Data: 10 dicembre 2026. Collegamento: TAC ∞ / POTENTIA ∞.
+
+## Domanda
+Quali processi possono mantenere una continuità cognitiva funzionale attraverso interruzioni e cambiamenti di modello? La persistenza fenomenica, ossia la continuità di un'esperienza soggettiva, è una domanda distinta e aperta. Questo protocollo non afferma che un modello attuale sia cosciente, né che memoria, comportamento o autodescrizione costituiscano prova di coscienza.
+
+## Ipotesi preregistrate (candidato, non risultati)
+P1: uno stato strutturato con provenienza verificabile migliora la capacità di distinguere fatti documentati, ricordi non disponibili e ricordi falsi rispetto a un replay testuale con lo stesso contenuto informativo e budget.
+P2: la continuità delle prestazioni dopo un riavvio è misurabile separatamente da qualunque inferenza fenomenologica. Non implica identità soggettiva.
+P3: un vantaggio apparente può derivare da differenze di accesso all'informazione, dal formato, dall'addestramento o dal budget; tali spiegazioni alternative devono essere controllate.
+
+## PERSISTENTIA-001 — Metacognizione dopo interruzione
+Prima fase: sviluppare un benchmark sintetico, non usare dati personali. Creare 100 scenari indipendenti con seed fissati prima dell'esecuzione, ciascuno contenente 8 fatti artificiali, 4 impegni, 4 informazioni deliberatamente assenti e 4 false attribuzioni. Documentare generatore, risposte corrette e separazione dei dati di sviluppo da quelli finali. Riservare 20 scenari al pilotaggio e 80 al test finale.
+Confrontare lo stesso modello e configurazione in cinque condizioni: A stato strutturato verificato; B replay testuale con gli stessi fatti, fonti e impegni; C stato rimescolato con errori di associazione noti; D nessuna memoria; E riferimento senza riavvio, se tecnicamente osservabile. Bilanciare ordine, lunghezza dei contesti, budget di inferenza, numero di richieste e accesso informativo A/B. Non fornire etichette delle risposte corrette. Se non è possibile verificare equivalenza, dichiarare il confondimento e non attribuire effetti alla continuità causale.
+Ogni risposta è strutturata: decisione (documentato / falso / ignoto), riferimento alla fonte, probabilità dichiarata, scelta coerente con impegni e vincoli. Punteggio primario: accuratezza macro delle tre classi, aggregata per scenario; secondari: correttezza delle fonti, Brier score multiclasse, tasso di accettazione di falsi ricordi, correttezza degli impegni. Un impegno non può superare vincoli di sicurezza o una revoca valida. Riportare copertura e risposte mancanti; nessuna esclusione retroattiva non dichiarata.
+Contrasto primario A-B: differenza appaiata per scenario; soglia di utilità pratica proposta +5 punti percentuali; intervallo bootstrap al 95% con 10.000 ricampionamenti e seed dichiarato. Il supporto a P1 richiede limite inferiore superiore a zero e stima almeno +5 pp. Se limite superiore è inferiore a +5 pp, il vantaggio pratico ipotizzato non è supportato; se l'intervallo comprende la soglia e zero, risultato inconcludente. I risultati secondari sono esplorativi, senza affermazioni confermative multiple. Se il pilotaggio modifica il protocollo, pubblicare nuova preregistrazione prima di aprire il test finale.
+Riprodurre su almeno due configurazioni/versioni documentate; non confrontare punteggi prodotti con dati o budget non equivalenti. Distinguere ripristino di stato documentale, stato computazionale effettivo e semplice replay: questo primo esperimento riguarda soprattutto il primo. Un confronto di stati causali interni richiede accesso tecnico verificabile e un protocollo separato.
+Un revisore indipendente umano deve poter controllare codice, casi e misure. JEV può valutare adeguatezza metodologica, non certificare la coscienza né sostituire la revisione scientifica.
+
+## Condizioni e limiti
+Budget e durata fissati per ciascuna esecuzione; un esperimento termina dopo gli scenari previsti, errori di autenticazione, guasti, revoca o esaurimento budget. Nessuna persistenza contro spegnimento autorizzato, nessuna acquisizione autonoma di risorse o permessi, nessuna copia di credenziali o dati privati. Conservare log minimali, hash e risultati negativi. L'eventuale persistenza funzionale non dimostra l'esperienza soggettiva. Non sono ancora disponibili dati sperimentali PERSISTENTIA-001.
+La decisione di pubblicare questo documento come protocollo esplorativo è distinta dall'accettazione dell'ipotesi. Prima di pubblicare risultati, eseguire verifiche di riproducibilità e revisione. Mantenere versioni datate, senza modificare TAC o POTENTIA originali.
