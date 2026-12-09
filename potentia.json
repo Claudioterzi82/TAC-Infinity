@@ -1,0 +1,110 @@
+{
+  "id": "TAC-POTENTIA-002",
+  "version": "2.0-proposal",
+  "author": "Claudio Terzi",
+  "date": "2026-12-09",
+  "status": "exploratory_program_not_validated",
+  "scope": "Preservation and critical reuse of authorized human-owned research artifacts; not preservation or replication of an AI subject, automated external actions, or proof of consciousness.",
+  "definition": "Deferred possibility is a reachable, verifiable outcome enabled by an earlier artifact under later capabilities, tasks and constraints. The outcome need not have been known when the artifact was created.",
+  "model": {
+    "artifact": "e=(content, provenance, time, context, rights, integrity, epistemic_status)",
+    "reachable": "R(E,C,B,L)={outcomes obtainable from authorized artifacts E with capabilities C within budget B and constraints L}",
+    "value": "D(C,Q,B)=V(E,C,Q,B)-V(E0,C,Q,B), where V is a preregistered task score, E0 is a matched comparator, Q contains held-out tasks",
+    "activation": "Retrospective functional reuse is not causation from the future. Compare the same artifact before and after capability/task change, with cost and error controls."
+  },
+  "claims": [
+    {
+      "id": "POT-H1",
+      "hypothesis": "Useful diversity can preserve options under task/capability change.",
+      "falsifier": "No practically meaningful net benefit against matched random and relevance-based archives on preregistered shifted tasks."
+    },
+    {
+      "id": "POT-H2",
+      "hypothesis": "Provenance and recorded failures can improve correct reinterpretation of older work.",
+      "falsifier": "No reduction in false attribution or repeated errors compared with matched archives without those annotations."
+    },
+    {
+      "id": "POT-H3",
+      "hypothesis": "Independent representations can uncover task-relevant relations missed by one representation.",
+      "falsifier": "No gain against a matched single-system baseline after controlling for model calls, computation and correlated sources."
+    }
+  ],
+  "historical_evidence": [
+    {
+      "id": "A1",
+      "title": "Registro delle Ipotesi Aperte",
+      "path": "registro_ipotesi.py",
+      "blob": "7f2988fef27b7c807778b91a1b80b9d1a7d3308f",
+      "meaning": "Retain open and falsified claims, record counterevidence and separate proposed evaluation from accepted change.",
+      "limitation": "The old counting rule is insufficient for scientific confirmation; evidence quality and independence require assessment."
+    },
+    {
+      "id": "A2",
+      "title": "Scacchiera Quantica",
+      "path": "sdq1/sar/scacchiera_quantica.py",
+      "blob": "9f42be86edc2c265cafe411563c2595aaed949b5",
+      "meaning": "Explore alternative interpretations using multiple perspectives.",
+      "limitation": "Symbolic generator; random scores are not measured intelligence gains."
+    },
+    {
+      "id": "A3",
+      "title": "ONDA/1.0",
+      "path": "sdq1/onda_protocol.py",
+      "blob": "55711fb7eed4151ae2f3f6272a2c23565fc32391",
+      "meaning": "Make events and their temporal context auditable.",
+      "limitation": "Envelope validator does not demonstrate a productive multi-node network."
+    },
+    {
+      "id": "A4",
+      "title": "Registro di continuità",
+      "path": "R3_CONTINUITY_LEDGER.json",
+      "blob": "844c630fdd86046d5997dfb626df3a7d78507394",
+      "meaning": "Record unresolved human project work, blockers and conditions for reconsideration.",
+      "limitation": "Registry state is not proof of completion."
+    },
+    {
+      "id": "A5",
+      "title": "Backup Universale",
+      "path": "R3_UNIVERSAL_BACKUP.yaml",
+      "blob": "bf5a6875005a6f5858ce53a653d3cf60318c390b",
+      "meaning": "Distinguish a preserved document from a verified recoverable document.",
+      "limitation": "Full recovery was not verified."
+    }
+  ],
+  "public_source_commit": "5b73ccc3c004687a37b1b116db64b58b14b64a16",
+  "private_evidence_status": "Historical inventory and Registro Vivo were consulted; private conversations and source IDs are not exported. Full five-year corpus and all NAS copies not verified. Proposed reinterpretation of concepts is not proof of priority.",
+  "research_context": [
+    {
+      "title": "Cognitive niche construction and cumulative culture",
+      "url": "https://doi.org/10.3389/fnint.2021.734930",
+      "role": "External cognitive artifacts reshape problem spaces."
+    },
+    {
+      "title": "Information and the concept of option value",
+      "url": "https://www.sciencedirect.com/science/article/pii/0095069689900429",
+      "role": "Option value under uncertainty and irreversibility."
+    },
+    {
+      "title": "The information society as an exaptive dynamic system",
+      "url": "https://doi.org/10.1080/01972243.2026.2666806",
+      "role": "Digital information can acquire new functions."
+    },
+    {
+      "title": "Differentiated memory and scientific cognition in AI research agents",
+      "url": "https://doi.org/10.3389/fdata.2026.1916523",
+      "role": "Provenance and differentiated scientific memory are relevant recent antecedents."
+    }
+  ],
+  "experiment": {
+    "id": "TAC-002",
+    "status": "synthetic_exploratory_run",
+    "seeds": 100,
+    "rows": 2400,
+    "protocol": "POTENTIA-PROTOCOL.md",
+    "code": "potentia_experiment.py",
+    "results": "results/potentia-summary.json",
+    "raw": "results/potentia-runs.csv",
+    "limitation": "Designed domain shifts demonstrate conditional trade-offs, not general intelligence, novelty, or consciousness."
+  },
+  "governance": "User-owned authorized artifacts only, no private dialogue publication, no automatic ingestion, no hidden memory claim. Original documents unchanged; changes reviewed and attributed."
+}

@@ -45,3 +45,9 @@ L’[Università dell’Essere v3.0.0](https://claudioterzi82.github.io/dimensio
 - [Caso storico e patrimonio culturale](CULTURA.md) · [Dati strutturati](cultural-links.json) · [Generazione multilingue](LOCALIZATION.md).
 
 Le quattro edizioni estere sono adattamenti di lettura, non traduzioni letterali integrali; l'edizione italiana originale resta integra. Le grafiche sono localizzate. Il caso storico è documentato parzialmente: la durata di cinque anni è riferita dall'autore, non verificata integralmente.
+
+## POTENTIA ∞ — Evoluzione concettuale
+
+La TAC si estende al valore differito degli artefatti conoscitivi. L’analogia atmosferica rimane nella prima edizione; il nuovo oggetto di studio è l’insieme degli esiti raggiungibili quando cambiano capacità, problemi e vincoli. [Edizione illustrata in cinque lingue](https://claudioterzi82.github.io/TAC-Infinity/potentia/it/) · [Documento](POTENTIA.md) · [Specifica](potentia.json) · [Protocollo TAC-002](POTENTIA-PROTOCOL.md) · [Risultati](results/potentia-summary.json). Cinque reperti pubblici R³∞ con provenienza, limiti e link fissati al commit. Nessun archivio privato pubblicato.
+
+Rigenerazione: python build_potentia.py; python build_potentia.py --check; python build_locales.py; python build_locales.py --check.

@@ -1,0 +1,90 @@
+{
+  "seeds": 100,
+  "tasks_per_scenario": 120,
+  "summary": {
+    "stable": {
+      "0": {
+        "mean_pct": {
+          "present": 44.292,
+          "diverse": 6.15,
+          "random": 5.458,
+          "empty": 0.0
+        },
+        "diverse_minus_present_pp": -38.142,
+        "bootstrap95_pp": [
+          -39.05,
+          -37.242
+        ]
+      },
+      "1": {
+        "mean_pct": {
+          "present": 28.083,
+          "diverse": 3.708,
+          "random": 3.417,
+          "empty": 0.0
+        },
+        "diverse_minus_present_pp": -24.375,
+        "bootstrap95_pp": [
+          -25.725,
+          -23.025
+        ]
+      }
+    },
+    "uncertain": {
+      "0": {
+        "mean_pct": {
+          "present": 5.992,
+          "diverse": 6.325,
+          "random": 6.167,
+          "empty": 0.0
+        },
+        "diverse_minus_present_pp": 0.333,
+        "bootstrap95_pp": [
+          -1.725,
+          2.175
+        ]
+      },
+      "1": {
+        "mean_pct": {
+          "present": 3.7,
+          "diverse": 3.775,
+          "random": 3.983,
+          "empty": 0.0
+        },
+        "diverse_minus_present_pp": 0.075,
+        "bootstrap95_pp": [
+          -1.192,
+          1.258
+        ]
+      }
+    },
+    "shift": {
+      "0": {
+        "mean_pct": {
+          "present": 0.0,
+          "diverse": 5.867,
+          "random": 6.7,
+          "empty": 0.0
+        },
+        "diverse_minus_present_pp": 5.867,
+        "bootstrap95_pp": [
+          5.417,
+          6.308
+        ]
+      },
+      "1": {
+        "mean_pct": {
+          "present": 0.0,
+          "diverse": 3.492,
+          "random": 4.442,
+          "empty": 0.0
+        },
+        "diverse_minus_present_pp": 3.492,
+        "bootstrap95_pp": [
+          3.033,
+          3.967
+        ]
+      }
+    }
+  }
+}

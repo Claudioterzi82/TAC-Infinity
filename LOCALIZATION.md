@@ -15,3 +15,5 @@ Il generatore aggiorna automaticamente le pagine e i diagrammi da un catalogo di
 Terzo Sguardo: cinque URL pubblici; Università dell'Essere: edizione originale multilingue. Entrambi restano autonomi. Il collegamento non trasferisce dati personali, diari o conversazioni e non autorizza raccolta o addestramento. L'originale italiano TAC si può ricostruire eliminando soltanto i blocchi aggiuntivi TAC-L10N.
 
 © 2026 Claudio Terzi.
+
+POTENTIA: catalogo separato potentia-locales.json. Eseguire python build_potentia.py e python build_potentia.py --check, poi build_locales.py per aggiornare il collegamento sulle cinque pagine principali. Il capitolo aggiuntivo non sostituisce le edizioni precedenti.

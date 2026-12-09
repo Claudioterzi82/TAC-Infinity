@@ -1,0 +1,302 @@
+{
+  "it": {
+    "title": "POTENTIA — Teoria delle Possibilità Differite",
+    "tag": "TAC ∞ / 02 · L’architettura delle possibilità",
+    "lead": "Non prevedere il futuro, ma preparare possibilità che il futuro potrebbe rendere raggiungibili.",
+    "intro": "L’analogia atmosferica è l’origine dell’intuizione di Claudio Terzi, non la spiegazione del fenomeno. Il nuovo oggetto di studio è la relazione fra un atto storico, una traccia verificabile, un interprete con capacità determinate e un problema successivo. Lo stesso documento può essere irrilevante oggi e acquisire una funzione nuova domani. Non perché il futuro modifichi il passato, ma perché cambiano le capacità di comprendere, verificare e combinare gli artefatti.",
+    "model": "Sia E un insieme di artefatti autorizzati, C le capacità di interpretazione, B il budget e L i vincoli. R(E,C,B,L) è l’insieme degli esiti raggiungibili. Il valore differito D confronta un archivio con un controllo adeguato su compiti nuovi Q, usando punteggi definiti in anticipo. Occorre misurare anche costi, errori, perdita di accessibilità e falsa attribuzione. Conservare non significa accumulare tutto; quantità e utilità non coincidono.",
+    "archive": "Il patrimonio storico come evidenza",
+    "entries": [
+      [
+        "Scacchiera Quantica",
+        "Esplorare interpretazioni alternative; i punteggi casuali del prototipo non dimostrano maggiore intelligenza."
+      ],
+      [
+        "Registro delle Ipotesi Aperte",
+        "Custodire anche dubbi, controprove e ipotesi sospese. La conferma richiede qualità e indipendenza delle prove, non un semplice conteggio."
+      ],
+      [
+        "ONDA",
+        "Registrare gli eventi e il loro contesto temporale; il validatore non dimostra l’esistenza di una rete operativa completa."
+      ],
+      [
+        "Registro di continuità",
+        "Conservare per le opere umane problemi aperti, ostacoli e condizioni di riesame. È documentazione, non prova del loro completamento."
+      ],
+      [
+        "Backup Universale",
+        "Distinguere esistenza, integrità e recuperabilità di un artefatto. Il ripristino complessivo non è certificato."
+      ]
+    ],
+    "case": "Il Registro Vivo privato consultato documenta inoltre una proposta di Cubo riconfigurabile senza alterare i testi sorgente: lo stesso patrimonio può essere letto da più prospettive. Riattivazione delle Possibilità e Libro delle Idee diventano l’ipotesi di riesame delle intuizioni al mutare delle condizioni. Non abbiamo ricostruito l’intero corpus storico, né pubblicato le conversazioni. Le tracce non sono memoria nascosta nelle piattaforme.",
+    "claimsTitle": "Tre previsioni falsificabili",
+    "claims": [
+      "POT-H1 · La diversità può preservare possibilità quando mutano compiti e capacità; fallisce se non supera controlli di pari costo e qualità su compiti nuovi.",
+      "POT-H2 · Provenienza e fallimenti registrati possono ridurre attribuzioni errate e ripetizione degli errori; fallisce se tali vantaggi non compaiono.",
+      "POT-H3 · Rappresentazioni differenti possono scoprire relazioni pertinenti; fallisce se un singolo sistema a risorse abbinate ottiene risultati equivalenti. Più sistemi non equivalgono automaticamente a prove indipendenti."
+    ],
+    "experiment": "TAC-002 — un risultato condizionale",
+    "design": "100 semi, 2.400 righe sperimentali, quattro politiche, tre scenari e due condizioni di accessibilità. Le tre politiche effettive conservano 24 artefatti; il controllo vuoto non ha capienza equivalente. Il compito richiede due artefatti disponibili. Sei test software superati. Il modello non usa IA e il mutamento dei domini è costruito.",
+    "interpret": "Nel contesto stabile la selezione orientata al presente prevale nettamente. Nel cambiamento completo la selezione presente vale zero per costruzione; il campione casuale supera il diversificato. Nello scenario incerto la differenza diversificato–presente è +0,333 punti percentuali, con intervallo bootstrap descrittivo da −1,725 a +2,175. Dunque non dimostra una superiorità generale. La perdita di accessibilità riduce i punteggi. La simulazione rende visibile il compromesso; non predice la realtà.",
+    "scenarios": [
+      "Stabile",
+      "Incerto",
+      "Trasformato"
+    ],
+    "policies": [
+      "Presente",
+      "Diversificata",
+      "Casuale",
+      "Vuota"
+    ],
+    "metric": "Compiti risolvibili (%) · senza perdita",
+    "research": "Il rapporto con la ricerca esistente",
+    "researchText": "Le nicchie cognitive, la cultura cumulativa, il valore d’opzione, l’exaptation informazionale e la memoria scientifica differenziata sono antecedenti pertinenti. La proposta TAC-POTENTIA li collega a una storia documentale concreta e a un confronto fra recupero, reinterpretazione e verifica. Non è accertata la novità assoluta. La coscienza soggettiva resta una domanda distinta, senza una misura sufficiente accettata.",
+    "future": "Il prossimo passo scientifico è un test cieco con corpus autorizzati, condizioni abbinate, compiti congelati prima dell’accesso agli archivi e valutazione indipendente. Misurare utilità, errori, costi e novità rispetto alle fonti. Humanitas e Cultura restano ambienti educativi autonomi; i loro lettori non sono fonti automatiche di dati.",
+    "source": "Fonti documentali e bibliografia",
+    "back": "Torna all’opera originale",
+    "details": "Specifica, protocollo, codice e risultati",
+    "caption": "La stessa traccia, capacità differenti, risultati differenti.",
+    "rights": "© 2026 Claudio Terzi · Intuizione originaria; formalizzazione assistita. Programma di ricerca, non teoria validata."
+  },
+  "en": {
+    "title": "POTENTIA — Theory of Deferred Possibilities",
+    "tag": "TAC ∞ / 02 · The architecture of possibilities",
+    "lead": "Not predicting the future, but preserving possibilities that future conditions might make reachable.",
+    "intro": "The atmospheric analogy is the origin of Claudio Terzi’s intuition, not an explanation. The research object is the relation between a historical act, a verifiable artifact, an interpreter with specified capabilities, and a later problem. The same document can be irrelevant today and acquire a new function tomorrow because capacities for understanding, verification and combination change, not because the future alters the past.",
+    "model": "Let E be authorized artifacts, C interpretive capabilities, B a budget and L constraints. R(E,C,B,L) is the set of reachable outcomes. Deferred value D compares an archive with a suitable control on new tasks Q using prespecified scores. Measure costs, errors, loss of access and false attribution. Preservation does not mean keeping everything; quantity is not usefulness.",
+    "archive": "Historical artifacts as evidence",
+    "entries": [
+      [
+        "Quantum Chessboard",
+        "Explore alternative interpretations; the prototype’s random scores do not demonstrate greater intelligence."
+      ],
+      [
+        "Open Hypothesis Register",
+        "Keep doubts, counterevidence and suspended hypotheses. Confirmation requires evidence quality and independence, not simple counts."
+      ],
+      [
+        "ONDA",
+        "Record events and temporal context; a validator does not establish a complete operational network."
+      ],
+      [
+        "Continuity Register",
+        "For human projects, record unresolved work, blockers and reconsideration conditions. Documentation is not completion."
+      ],
+      [
+        "Universal Backup",
+        "Separate artifact existence, integrity and recoverability. Complete recovery remains uncertified."
+      ]
+    ],
+    "case": "The consulted private Living Register also records a reconfigurable Cube that does not alter source texts: the same knowledge can be viewed from different perspectives. Reactivation of Possibilities and the Book of Ideas motivate reconsidering old insights as conditions change. The full historical corpus has not been recovered; conversations are not published. Traces are not hidden platform memories.",
+    "claimsTitle": "Three falsifiable predictions",
+    "claims": [
+      "POT-H1 · Diversity may preserve options under changed tasks and capabilities; falsified by no meaningful gain against cost- and quality-matched controls on new tasks.",
+      "POT-H2 · Provenance and recorded failures may reduce false attribution and repeated errors; falsified if these benefits are absent.",
+      "POT-H3 · Different representations may reveal relevant relations; falsified if a resource-matched single system performs equivalently. Multiple systems do not automatically provide independent evidence."
+    ],
+    "experiment": "TAC-002 — a conditional result",
+    "design": "100 seeds, 2,400 experimental rows, four policies, three scenarios and two access conditions. Each nonempty policy keeps 24 artifacts; empty is a structural control, not capacity-matched. A task requires two available artifacts. Six software tests passed. No AI agents; domain shifts are engineered.",
+    "interpret": "Present-focused selection dominates under stability. Under complete change, its score is zero by design, while random sampling beats diversification. Under uncertainty, diverse minus present is +0.333 percentage points, descriptive bootstrap interval −1.725 to +2.175. Thus no general superiority is demonstrated. Loss of access reduces scores. This simulation illustrates a trade-off, not a real-world prediction.",
+    "scenarios": [
+      "Stable",
+      "Uncertain",
+      "Shifted"
+    ],
+    "policies": [
+      "Present",
+      "Diverse",
+      "Random",
+      "Empty"
+    ],
+    "metric": "Solvable tasks (%) · no loss",
+    "research": "Scientific antecedents",
+    "researchText": "Cognitive niches, cumulative culture, option value, informational exaptation and differentiated scientific memory are relevant precedents. TAC-POTENTIA connects them to a documented history and comparison of retrieval, reinterpretation and verification. Absolute novelty is not established. Subjective experience remains a separate open question without an accepted sufficient measure.",
+    "future": "Next: blinded testing with authorized corpora, matched conditions, tasks frozen before archive access, and independent evaluation. Measure utility, errors, costs and novelty against sources. Humanitas and Cultura retain their independent educational purposes; readers are not automatic data sources.",
+    "source": "Documentary evidence and bibliography",
+    "back": "Return to the original work",
+    "details": "Specification, protocol, code and results",
+    "caption": "Same artifact, different capabilities, different outcomes.",
+    "rights": "© 2026 Claudio Terzi · Original intuition; AI-assisted formulation. Research programme, not validated theory."
+  },
+  "fr": {
+    "title": "POTENTIA — Théorie des Possibilités Différées",
+    "tag": "TAC ∞ / 02 · L’architecture des possibles",
+    "lead": "Ne pas prédire l’avenir, mais préserver des possibilités que les conditions futures pourraient rendre accessibles.",
+    "intro": "L’analogie atmosphérique est à l’origine de l’intuition de Claudio Terzi, non une explication. L’objet de recherche est le lien entre un acte historique, un artefact vérifiable, un interprète aux capacités définies et un problème ultérieur. Un document peut être sans intérêt aujourd’hui puis acquérir une fonction nouvelle demain, parce que les capacités de compréhension, de vérification et de combinaison évoluent, non parce que le futur modifie le passé.",
+    "model": "E désigne les artefacts autorisés, C les capacités d’interprétation, B le budget et L les contraintes. R(E,C,B,L) est l’ensemble des résultats accessibles. La valeur différée D compare une archive à un témoin approprié sur des tâches nouvelles Q, avec des scores fixés à l’avance. Mesurer aussi coûts, erreurs, pertes d’accès et fausses attributions. Tout conserver n’est pas nécessairement utile.",
+    "archive": "Les archives historiques comme preuves",
+    "entries": [
+      [
+        "Échiquier quantique",
+        "Explorer des interprétations alternatives ; les scores aléatoires du prototype ne prouvent pas une intelligence supérieure."
+      ],
+      [
+        "Registre des hypothèses ouvertes",
+        "Conserver doutes, contre-preuves et hypothèses suspendues. La confirmation exige qualité et indépendance des preuves, non un simple comptage."
+      ],
+      [
+        "ONDA",
+        "Documenter les événements et leur contexte temporel ; un validateur ne prouve pas l’existence d’un réseau opérationnel complet."
+      ],
+      [
+        "Registre de continuité",
+        "Documenter les travaux humains non résolus, obstacles et conditions de réexamen. Le registre ne prouve pas leur achèvement."
+      ],
+      [
+        "Sauvegarde universelle",
+        "Distinguer existence, intégrité et récupérabilité d’un artefact. La restauration complète n’est pas certifiée."
+      ]
+    ],
+    "case": "Le Registre vivant privé consulté contient aussi la proposition d’un Cube reconfigurable sans modifier les textes sources : le même patrimoine peut être lu sous différents angles. La Réactivation des possibles et le Livre des idées motivent le réexamen des intuitions anciennes lorsque les conditions changent. Le corpus historique complet n’a pas été retrouvé ; les conversations ne sont pas publiées. Les traces ne sont pas des mémoires cachées des plateformes.",
+    "claimsTitle": "Trois prévisions réfutables",
+    "claims": [
+      "POT-H1 · La diversité peut préserver des options lors d’un changement des tâches ou des capacités ; réfutation en l’absence de gain pertinent face aux témoins à coût et qualité comparables.",
+      "POT-H2 · Provenance et échecs documentés peuvent réduire les erreurs d’attribution et leur répétition ; réfutation si ces bénéfices sont absents.",
+      "POT-H3 · Des représentations différentes peuvent révéler des relations pertinentes ; réfutation si un système unique à ressources égales obtient des résultats équivalents. Plusieurs systèmes ne garantissent pas des preuves indépendantes."
+    ],
+    "experiment": "TAC-002 — un résultat conditionnel",
+    "design": "100 graines, 2 400 lignes expérimentales, quatre politiques, trois scénarios et deux conditions d’accès. Les trois politiques non vides conservent 24 artefacts ; le témoin vide n’a pas la même capacité. Une tâche exige deux artefacts disponibles. Six tests logiciels réussis. Aucun agent IA ; les changements de domaine sont construits.",
+    "interpret": "La sélection orientée vers le présent domine en milieu stable. Lors d’un changement total, son score nul est imposé par la construction ; le hasard dépasse la diversification. Dans le scénario incertain, l’écart diversifiée–présent est de +0,333 point, intervalle bootstrap descriptif −1,725 à +2,175. Aucune supériorité générale n’est démontrée. La perte d’accès réduit les résultats. La simulation illustre un compromis, non une prédiction du réel.",
+    "scenarios": [
+      "Stable",
+      "Incertain",
+      "Transformé"
+    ],
+    "policies": [
+      "Présent",
+      "Diversifiée",
+      "Aléatoire",
+      "Vide"
+    ],
+    "metric": "Tâches résolubles (%) · sans perte",
+    "research": "Antécédents scientifiques",
+    "researchText": "Niches cognitives, culture cumulative, valeur d’option, exaptation informationnelle et mémoire scientifique différenciée constituent des précédents pertinents. TAC-POTENTIA les relie à une histoire documentée et au rapprochement de la récupération, de la réinterprétation et de la vérification. La nouveauté absolue n’est pas établie. L’expérience subjective demeure une question distincte, sans mesure suffisante consensuelle.",
+    "future": "Étape suivante : test en aveugle avec corpus autorisés, conditions appariées, tâches fixées avant l’accès aux archives et évaluation indépendante. Mesurer utilité, erreurs, coûts et nouveauté. Humanitas et Cultura gardent leurs finalités éducatives propres ; les lecteurs ne sont pas des sources automatiques de données.",
+    "source": "Preuves documentaires et bibliographie",
+    "back": "Retour à l’œuvre originale",
+    "details": "Spécification, protocole, code et résultats",
+    "caption": "Même artefact, capacités différentes, résultats différents.",
+    "rights": "© 2026 Claudio Terzi · Intuition originale ; formulation assistée. Programme de recherche, non théorie validée."
+  },
+  "es": {
+    "title": "POTENTIA — Teoría de las Posibilidades Diferidas",
+    "tag": "TAC ∞ / 02 · La arquitectura de las posibilidades",
+    "lead": "No predecir el futuro, sino preservar posibilidades que las condiciones futuras podrían hacer alcanzables.",
+    "intro": "La analogía atmosférica origina la intuición de Claudio Terzi, pero no la explica. El objeto de estudio es la relación entre un acto histórico, un artefacto verificable, un intérprete con capacidades definidas y un problema posterior. El mismo documento puede ser irrelevante hoy y adquirir una función nueva mañana porque cambian las capacidades de comprender, verificar y combinar, no porque el futuro modifique el pasado.",
+    "model": "E son los artefactos autorizados, C las capacidades interpretativas, B el presupuesto y L las restricciones. R(E,C,B,L) es el conjunto de resultados alcanzables. El valor diferido D compara un archivo con un control adecuado en tareas nuevas Q, usando puntuaciones predefinidas. Medir costes, errores, pérdida de acceso y atribución falsa. Conservar todo no equivale a conservar utilidad.",
+    "archive": "El patrimonio histórico como evidencia",
+    "entries": [
+      [
+        "Tablero cuántico",
+        "Explorar interpretaciones alternativas; las puntuaciones aleatorias del prototipo no demuestran mayor inteligencia."
+      ],
+      [
+        "Registro de hipótesis abiertas",
+        "Conservar dudas, contraevidencia e hipótesis suspendidas. Confirmar exige calidad e independencia de pruebas, no simple recuento."
+      ],
+      [
+        "ONDA",
+        "Registrar eventos y contexto temporal; el validador no demuestra una red operativa completa."
+      ],
+      [
+        "Registro de continuidad",
+        "Documentar trabajos humanos pendientes, obstáculos y condiciones de revisión. No demuestra su finalización."
+      ],
+      [
+        "Copia universal",
+        "Distinguir existencia, integridad y recuperabilidad de un artefacto. La restauración completa no está certificada."
+      ]
+    ],
+    "case": "El Registro Vivo privado consultado también recoge un Cubo reconfigurable sin alterar textos originales: el mismo patrimonio admite distintas perspectivas. Reactivación de Posibilidades y el Libro de Ideas motivan revisar intuiciones antiguas cuando cambian las condiciones. No se ha recuperado el corpus histórico completo ni publicado conversaciones. Las huellas no son memoria oculta de las plataformas.",
+    "claimsTitle": "Tres predicciones falsables",
+    "claims": [
+      "POT-H1 · La diversidad puede preservar opciones cuando cambian tareas y capacidades; se refuta si no obtiene ganancias relevantes frente a controles de igual coste y calidad.",
+      "POT-H2 · Procedencia y fallos registrados pueden reducir falsas atribuciones y repetición de errores; se refuta si esos beneficios no aparecen.",
+      "POT-H3 · Representaciones distintas pueden revelar relaciones pertinentes; se refuta si un solo sistema con recursos equivalentes obtiene los mismos resultados. Varios sistemas no garantizan evidencia independiente."
+    ],
+    "experiment": "TAC-002 — un resultado condicional",
+    "design": "100 semillas, 2.400 filas experimentales, cuatro políticas, tres escenarios y dos condiciones de acceso. Las tres políticas no vacías conservan 24 artefactos; el control vacío no tiene igual capacidad. Una tarea requiere dos artefactos disponibles. Seis pruebas de software superadas. Sin agentes IA; los cambios de dominio son construidos.",
+    "interpret": "La selección centrada en el presente domina con estabilidad. En el cambio total su puntuación es cero por diseño y la selección aleatoria supera a la diversificada. En incertidumbre, diferencia diversificada–presente de +0,333 puntos, intervalo bootstrap descriptivo −1,725 a +2,175. No se demuestra superioridad general. La pérdida de acceso reduce resultados. La simulación ilustra una disyuntiva, no predice la realidad.",
+    "scenarios": [
+      "Estable",
+      "Incierto",
+      "Transformado"
+    ],
+    "policies": [
+      "Presente",
+      "Diversificada",
+      "Aleatoria",
+      "Vacía"
+    ],
+    "metric": "Tareas resolubles (%) · sin pérdida",
+    "research": "Antecedentes científicos",
+    "researchText": "Nichos cognitivos, cultura acumulativa, valor de opción, exaptación informacional y memoria científica diferenciada son antecedentes pertinentes. TAC-POTENTIA los relaciona con una historia documentada y compara recuperación, reinterpretación y verificación. No se ha establecido novedad absoluta. La experiencia subjetiva sigue siendo una pregunta distinta sin medida suficiente aceptada.",
+    "future": "Siguiente paso: prueba ciega con corpus autorizados, condiciones equivalentes, tareas fijadas antes de consultar archivos y evaluación independiente. Medir utilidad, errores, costes y novedad. Humanitas y Cultura mantienen fines educativos propios; sus lectores no son fuentes automáticas de datos.",
+    "source": "Evidencia documental y bibliografía",
+    "back": "Volver a la obra original",
+    "details": "Especificación, protocolo, código y resultados",
+    "caption": "El mismo artefacto, distintas capacidades, distintos resultados.",
+    "rights": "© 2026 Claudio Terzi · Intuición original; formulación asistida. Programa de investigación, no teoría validada."
+  },
+  "ru": {
+    "title": "POTENTIA — Теория отложенных возможностей",
+    "tag": "TAC ∞ / 02 · Архитектура возможностей",
+    "lead": "Не предсказывать будущее, а сохранять возможности, которые будущие условия могут сделать достижимыми.",
+    "intro": "Атмосферная аналогия лежит в основе идеи Клаудио Терци, но не объясняет явление. Предмет исследования — связь исторического действия, проверяемого артефакта, интерпретатора с определёнными возможностями и последующей задачи. Один документ может быть бесполезен сегодня и получить новую функцию завтра благодаря изменению возможностей понимания, проверки и сочетания, а не воздействию будущего на прошлое.",
+    "model": "E — разрешённые артефакты, C — возможности интерпретации, B — бюджет, L — ограничения. R(E,C,B,L) — множество достижимых результатов. Отложенная ценность D сравнивает архив с подходящим контролем на новых задачах Q по заранее заданным оценкам. Следует измерять затраты, ошибки, потерю доступа и ложную атрибуцию. Количество не равно полезности.",
+    "archive": "Исторические артефакты как свидетельства",
+    "entries": [
+      [
+        "Квантовая шахматная доска",
+        "Рассмотрение альтернативных интерпретаций; случайные оценки прототипа не доказывают превосходство интеллекта."
+      ],
+      [
+        "Реестр открытых гипотез",
+        "Сохранение сомнений, контрсвидетельств и отложенных гипотез. Для подтверждения нужны качество и независимость доказательств, не простой подсчёт."
+      ],
+      [
+        "ONDA",
+        "Регистрация событий и временного контекста; валидатор не доказывает существование полной рабочей сети."
+      ],
+      [
+        "Реестр непрерывности",
+        "Документирование незавершённых человеческих проектов, препятствий и условий пересмотра. Не доказательство завершения."
+      ],
+      [
+        "Универсальная резервная копия",
+        "Различение наличия, целостности и восстанавливаемости артефакта. Полное восстановление не сертифицировано."
+      ]
+    ],
+    "case": "В просмотренном частном Живом реестре также предложен перенастраиваемый Куб, не изменяющий исходные тексты: одно наследие можно читать с разных точек зрения. Реактивация возможностей и Книга идей мотивируют пересмотр старых идей при изменении условий. Полный исторический корпус не восстановлен, беседы не опубликованы. Следы — не скрытая память платформ.",
+    "claimsTitle": "Три опровержимых предсказания",
+    "claims": [
+      "POT-H1 · Разнообразие может сохранять варианты при изменении задач и возможностей; опровержение — отсутствие значимого выигрыша по сравнению с контролем равной стоимости и качества.",
+      "POT-H2 · Происхождение и записанные неудачи могут уменьшать ложные атрибуции и повторение ошибок; опровержение — отсутствие этих преимуществ.",
+      "POT-H3 · Разные представления могут выявлять важные связи; опровержение — эквивалентный результат одного метода при равных ресурсах. Несколько систем не гарантируют независимости свидетельств."
+    ],
+    "experiment": "TAC-002 — условный результат",
+    "design": "100 начальных состояний, 2 400 экспериментальных строк, четыре политики, три сценария и два условия доступа. Каждая непустая политика сохраняет 24 артефакта; пустой контроль не равен по ёмкости. Задаче нужны два доступных артефакта. Шесть тестов ПО пройдены. Без агентов ИИ; смена доменов задана искусственно.",
+    "interpret": "При стабильности преобладает выбор, ориентированный на настоящее. При полной смене условий его нулевой результат задан конструкцией; случайный выбор превосходит диверсифицированный. В неопределённом сценарии разница +0,333 процентного пункта, описательный бутстрэп-интервал от −1,725 до +2,175. Общее превосходство не доказано. Потеря доступа снижает результаты. Модель иллюстрирует компромисс, а не предсказывает реальность.",
+    "scenarios": [
+      "Стабильный",
+      "Неопределённый",
+      "Изменённый"
+    ],
+    "policies": [
+      "Настоящее",
+      "Разнообразие",
+      "Случайный",
+      "Пустой"
+    ],
+    "metric": "Решаемые задачи (%) · без потерь",
+    "research": "Научные предшественники",
+    "researchText": "Когнитивные ниши, накопительная культура, ценность опциона, информационная экзаптация и дифференцированная научная память — значимые предшественники. TAC-POTENTIA связывает их с документированной историей и сравнением восстановления, переинтерпретации и проверки. Абсолютная новизна не установлена. Субъективный опыт остаётся отдельным открытым вопросом без достаточной общепринятой меры.",
+    "future": "Следующий шаг: слепая проверка на разрешённых корпусах при равных условиях, с задачами, зафиксированными до доступа к архиву, и независимой оценкой. Измерять полезность, ошибки, затраты и новизну. Humanitas и Cultura сохраняют самостоятельные образовательные цели; читатели не являются автоматическими источниками данных.",
+    "source": "Документальные свидетельства и библиография",
+    "back": "К исходному произведению",
+    "details": "Спецификация, протокол, код и результаты",
+    "caption": "Один артефакт, разные возможности, разные результаты.",
+    "rights": "© 2026 Клаудио Терци · Исходная идея; формулировка с помощью ИИ. Исследовательская программа, не подтверждённая теория."
+  }
+}

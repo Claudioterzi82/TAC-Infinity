@@ -204,5 +204,21 @@
       "es",
       "ru"
     ]
+  },
+  "potentia_extension": {
+    "id": "TAC-POTENTIA-002",
+    "status": "exploratory_program_not_validated",
+    "role": "Expansion from environmental analogy to deferred functional value of authorized human-owned knowledge artifacts",
+    "specification": "potentia.json",
+    "document": "POTENTIA.md",
+    "experiment": "TAC-002",
+    "languages": [
+      "it",
+      "en",
+      "fr",
+      "es",
+      "ru"
+    ],
+    "original_hypothesis_preserved": true
   }
 }
