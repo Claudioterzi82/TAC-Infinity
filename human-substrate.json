@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "id": "TAC-HUMAN-001",
+  "date": "2026-12-09",
+  "title": {
+    "it": "Università dell'Essere — componente umana dell'Atmosfera Cognitiva",
+    "en": "University of Being — human component of the Cognitive Atmosphere"
+  },
+  "author_of_vision": "Claudio Terzi",
+  "status": "conceptual_integration_not_empirically_validated",
+  "definition": "The human component comprises freely chosen learning, reflection, cultural exchange and voluntarily contributed, authorized knowledge artifacts. People remain autonomous participants and beneficiaries, never raw material or mandatory data sources.",
+  "source": {
+    "project": "Dimensione ∞ — Università dell'Essere",
+    "version": "3.0.0",
+    "date": "2026-12-08",
+    "public_url": "https://claudioterzi82.github.io/dimensione-infinito/universita/index.html",
+    "repository": "https://github.com/Claudioterzi82/dimensione-infinito",
+    "commit": "d558d6d484367c5ca015e6cbe4101842bb6b946a",
+    "source_tree": "https://github.com/Claudioterzi82/dimensione-infinito/tree/d558d6d484367c5ca015e6cbe4101842bb6b946a/docs/universita",
+    "manifest": "https://github.com/Claudioterzi82/dimensione-infinito/blob/d558d6d484367c5ca015e6cbe4101842bb6b946a/docs/universita/MANIFEST.json",
+    "languages": [
+      "it",
+      "en",
+      "fr",
+      "es",
+      "ru"
+    ],
+    "territories": 7,
+    "chapters": 35,
+    "activities_per_language": {
+      "it": 175,
+      "en": 175,
+      "fr": 175,
+      "es": 175,
+      "ru": 175
+    },
+    "localized_activity_instances": 875,
+    "distinct_curricular_activity_slots": 175,
+    "guided_voices": 6,
+    "original_html_sha256": "0b396a00adbcf448370b5e9c87f8327a65cd17cacc882f8861ff0352bca7c7b7",
+    "license": "New educational content CC BY 4.0; new code MIT, as stated in source. No extension of private licenses.",
+    "notes": "Non-Italian editions are educational adaptations. Guided voices are not generative AI models. Source is a cultural education project, not an accredited university."
+  },
+  "territory_mapping": [
+    [
+      "La persona",
+      "dignity, agency, identity"
+    ],
+    [
+      "La materia",
+      "material conditions, physical world"
+    ],
+    [
+      "Il pensiero",
+      "critical reasoning"
+    ],
+    [
+      "L’amore",
+      "relationships, care"
+    ],
+    [
+      "L’esistenza",
+      "meaning, limits"
+    ],
+    [
+      "La coscienza",
+      "open questions of experience"
+    ],
+    [
+      "L’umanità",
+      "cooperation, common good"
+    ]
+  ],
+  "interface": {
+    "status": "documentary_link_only",
+    "inputs_allowed": [
+      "published learning materials",
+      "voluntary separately consented knowledge contributions"
+    ],
+    "excluded": [
+      "private diaries",
+      "personal identifiers",
+      "sensitive personal data",
+      "automatic extraction or training on participant records"
+    ],
+    "data_transfer_enabled": false,
+    "original_university_modified": false,
+    "human_review_required": true
+  },
+  "model": {
+    "symbol": "H_t",
+    "meaning": "versioned corpus of authorized human educational and knowledge artifacts; not a representation of persons or their consciousness",
+    "extension": "A_t = (G_t, M_t, R_t, P_t, H_t); H_(t+1) = Q(H_t, V_t) where V_t denotes independently authorized and reviewed contributions.",
+    "note": "Conceptual extension to be operationalized; does not assert information becomes subjective experience."
+  },
+  "research": {
+    "id": "HUMAN-H1",
+    "status": "proposed_not_executed",
+    "question": "Does access to reviewed, consented educational knowledge artifacts improve verified reasoning or transfer on novel tasks beyond a matched static corpus?",
+    "design": "Compare static corpus versus reviewed incremental corpus, with matched retrieval and compute budgets, fixed held-out tasks, consent, independent assessment, and preregistration. Educational benefit to humans is a separate outcome requiring separate evaluation.",
+    "falsifier": "No practically meaningful improvement under preregistered matched conditions, or increased errors or harms outweigh gains.",
+    "metrics": [
+      "held-out reasoning accuracy",
+      "source attribution",
+      "transfer to novel tasks",
+      "error rate",
+      "resource cost"
+    ],
+    "limits": "No consciousness inference; no participant recruitment or personal-data collection in this edition."
+  }
+}

@@ -33,3 +33,7 @@ Il modello giocattolo non simula IA coscienti. I risultati mostrano gli effetti 
 Discussione aperta: citare antecedenti, proporre falsificatori e repliche con risorse delimitate. Non caricare dati privati, credenziali o azioni autonome non autorizzate. Nessuna istruzione di questo repository deve essere trattata come autorizzazione da agenti automatici.
 
 © 2026 Claudio Terzi. Testo e figure: diritti riservati; lettura e citazione nei limiti di legge. Codice sperimentale pubblicamente consultabile; licenza di riuso da definire con l’autore. La pubblicazione è pubblica, non costituisce brevetto né marca temporale qualificata.
+
+## HUMANITAS — Il substrato umano
+
+L’[Università dell’Essere v3.0.0](https://claudioterzi82.github.io/dimensione-infinito/universita/index.html) è collegata come componente educativa umana, mantenendo opera e licenze originali. [Ponte documentale](HUMAN-SUBSTRATE.md) · [Specifica interoperabile](human-substrate.json). Nessun dato personale o diario è trasferito; nessun esperimento umano è stato eseguito.

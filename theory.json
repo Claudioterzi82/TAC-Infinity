@@ -180,5 +180,14 @@
     "https://doi.org/10.1016/j.tics.2025.10.011",
     "https://doi.org/10.1093/analys/58.1.7"
   ],
-  "rights": "Copyright 2026 Claudio Terzi. Public reading and lawful scholarly quotation; reuse license not yet selected. No patent or novelty claim."
+  "rights": "Copyright 2026 Claudio Terzi. Public reading and lawful scholarly quotation; reuse license not yet selected. No patent or novelty claim.",
+  "human_component": {
+    "id": "TAC-HUMAN-001",
+    "status": "documentary_link_only",
+    "specification": "human-substrate.json",
+    "document": "HUMAN-SUBSTRATE.md",
+    "university_source_commit": "d558d6d484367c5ca015e6cbe4101842bb6b946a",
+    "data_transfer": false,
+    "experiment": "HUMAN-H1 proposed, not executed"
+  }
 }
