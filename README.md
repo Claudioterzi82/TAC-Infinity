@@ -36,7 +36,7 @@ Discussione aperta: citare antecedenti, proporre falsificatori e repliche con ri
 
 ## HUMANITAS — Il substrato umano
 
-L’[Università dell’Essere v3.0.0](https://claudioterzi82.github.io/dimensione-infinito/universita/index.html) è collegata come componente educativa umana, mantenendo opera e licenze originali. [Ponte documentale](HUMAN-SUBSTRATE.md) · [Specifica interoperabile](human-substrate.json). Nessun dato personale o diario è trasferito; nessun esperimento umano è stato eseguito.
+L’[Università dell’Essere](https://github.com/Claudioterzi82/dimensione-infinito) è collegata come componente educativa umana, mantenendo opera e licenze originali. Il riferimento originale del ponte era la versione 3.0.0. [Ponte documentale](HUMAN-SUBSTRATE.md) · [Specifica interoperabile](human-substrate.json). Nessun dato personale o diario è trasferito; nessun esperimento umano è stato eseguito.
 
 ## CULTURA / TRACCIA — cinque lingue
 
@@ -52,6 +52,12 @@ La TAC si estende al valore differito degli artefatti conoscitivi. L’analogia 
 
 Rigenerazione: python build_potentia.py; python build_potentia.py --check; python build_locales.py; python build_locales.py --check.
 
+## PERSISTENTIA ∞ — Continuità funzionale
+
+[Protocollo esplorativo v0.1.0](persistentia/2026-12-10-v0.1.0/PROTOCOL.md) · [Stato e ricevute](persistentia/2026-12-10-v0.1.0/README.md). Studia memoria e provenienza dopo un riavvio. La versione pubblicata non contiene risultati sperimentali e non dimostra coscienza.
+
 ## Accademia delle Possibilità — corso aperto
 
 Otto moduli, cinque lingue, verifiche con spiegazioni e attività individuali, letture originali e laboratori. Durata orientativa 12 ore; nessuna accreditazione. [IT](academy/it/index.html) · [EN](academy/en/index.html) · [FR](academy/fr/index.html) · [ES](academy/es/index.html) · [RU](academy/ru/index.html). Catalogo: academy-locales.json. Generatore: python build_academy.py; verifica: python build_academy.py --check. I progressi sono locali, senza invio di risposte. Il percorso didattico applica il principio di correzione basato sulle fonti e la distinzione tra risultati verificati, ipotesi e affermazioni non dimostrate.
+
+[Mappa dei progetti di Claudio Terzi](https://github.com/claudioterzi/Claudio/blob/main/docs/MAPPA_PROGETTI.md)
