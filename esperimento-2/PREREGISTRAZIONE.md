@@ -3,8 +3,8 @@
 **Teoria dell'Atmosfera Cognitiva · Esperimento 2 (sintetico)**
 Ideazione della teoria: **Claudio Terzi**. Disegno e codice di questa estensione: redatti con Claude il 17 dicembre 2026, da approvare dall'autore.
 
-> **Stato: BOZZA — NON FIRMATA.**
-> Diventa vincolante quando Claudio Terzi unisce questa modifica al ramo `main`.
+> **Stato: FIRMATA il 17/12/2026.**
+> È vincolante dall'unione al ramo `main`.
 > Prima della firma i semi confermativi 1000–1999 **non devono essere eseguiti**.
 > Dopo la firma ipotesi, soglie e codice non si cambiano: ogni deviazione si annota in fondo, con data.
 
@@ -73,7 +73,7 @@ python experiment2.py --confirm
 
 ## 7. Firma
 
-- [ ] Approvato da Claudio Terzi — data: ________
+- [x] Approvato da Claudio Terzi — 17 dicembre 2026, ore 22:40 (Bruxelles). Approvazione data a voce («Vai sul merge»); l'unione è stata eseguita da Claude su sua istruzione.
 
 ## 8. Deviazioni
 
