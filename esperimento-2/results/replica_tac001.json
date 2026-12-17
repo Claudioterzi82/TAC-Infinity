@@ -1,0 +1,18 @@
+{
+  "seeds": [
+    40,
+    999
+  ],
+  "mean_discoveries": {
+    "private": 15.317,
+    "batched": 27.419,
+    "live": 33.061,
+    "live_cost": 27.322
+  },
+  "live_minus_private": {
+    "mean": 17.745,
+    "min": 0,
+    "max": 35,
+    "share_not_positive": 0.0021
+  }
+}
