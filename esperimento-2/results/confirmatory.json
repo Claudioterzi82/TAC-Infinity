@@ -1,0 +1,29 @@
+{
+  "seeds": [
+    1000,
+    1999
+  ],
+  "analysis": {
+    "H1_live_minus_private": {
+      "mean": 17.851,
+      "ci95": [
+        17.448,
+        18.251
+      ]
+    },
+    "H2_breakeven_cost": 0.564,
+    "H3_error_curve": {
+      "0.0": 17.851,
+      "0.1": 11.297,
+      "0.2": 6.918,
+      "0.3": 3.701
+    },
+    "H4_live_delay_epoch_minus_batched": {
+      "mean": -3.372,
+      "ci95": [
+        -3.564,
+        -3.187
+      ]
+    }
+  }
+}
